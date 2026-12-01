@@ -1,0 +1,87 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-27T14:25:36.472Z",
+  "lcsc_code": "C51933334",
+  "manufacturer": "Guiguang light(桂光光电)",
+  "manufacturer_part_number": "GL2835UNW01",
+  "description": "2835 白灯 暖白 0.2w 铜支架 缺口负 负极朝孔",
+  "category": "发光二极管/LED",
+  "package": "SMD2835",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Color Temperature": "3000K~3200K",
+    "Lens Color": "Frosted Yellow Lens",
+    "Viewing Angle": "120°",
+    "Illumination Color": "Warm White",
+    "Forward Current": "60mA",
+    "Voltage - Forward(Vf)": "3V~3.4V",
+    "Operating Temperature": "-30°C~+85°C",
+    "Diode Configuration": "Discrete Diode"
+  },
+  "lcsc_stock": 3126,
+  "price_breaks": [
+    {
+      "quantity": 100,
+      "unitPrice": 0.0469,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0367,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.031,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 8000,
+      "unitPrice": 0.0276,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 48000,
+      "unitPrice": 0.0246,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 96000,
+      "unitPrice": 0.023,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.0076,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0059,
+      "currency": "USD"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.005,
+      "currency": "USD"
+    },
+    {
+      "quantity": 8000,
+      "unitPrice": 0.0045,
+      "currency": "USD"
+    },
+    {
+      "quantity": 48000,
+      "unitPrice": 0.004,
+      "currency": "USD"
+    },
+    {
+      "quantity": 96000,
+      "unitPrice": 0.0037,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/54646030.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/b56513b849b578c10cf1c5cb2bcabbfe.pdf?productCode=C51933334",
+  "datasheet_file": "references/suppliers/c51933334/c51933334-datasheet.pdf"
+}

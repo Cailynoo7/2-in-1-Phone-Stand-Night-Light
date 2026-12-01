@@ -1,0 +1,83 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T07:33:23.276Z",
+  "lcsc_code": "C29277",
+  "manufacturer": "SAMSUNG(三星)",
+  "manufacturer_part_number": "CL21A226MPQNNNE",
+  "description": "22uF ±20% 10V Ceramic Capacitor X5R 0805",
+  "category": "贴片电容(MLCC)",
+  "package": "0805",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Capacitance": "22uF",
+    "Temperature Coefficient": "X5R",
+    "Tolerance": "±20%",
+    "Voltage Rating": "10V"
+  },
+  "lcsc_stock": 18103,
+  "price_breaks": [
+    {
+      "quantity": 10,
+      "unitPrice": 0.1564,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.1191,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 300,
+      "unitPrice": 0.1025,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.0901,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 4000,
+      "unitPrice": 0.0851,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.0818,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.026,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.0198,
+      "currency": "USD"
+    },
+    {
+      "quantity": 300,
+      "unitPrice": 0.017,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.015,
+      "currency": "USD"
+    },
+    {
+      "quantity": 4000,
+      "unitPrice": 0.0141,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.0136,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/30029.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C29277",
+  "datasheet_file": "references/suppliers/c29277/c29277-datasheet.pdf"
+}

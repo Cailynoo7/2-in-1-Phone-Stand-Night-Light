@@ -1,0 +1,13 @@
+{
+  "formatVersion": 4,
+  "name": "卡通公交站牌台灯",
+  "title": "2-in-1 Phone Stand Desk Lamp",
+  "summary": "A desk lamp with a built-in phone stand, combining soft lighting and hands-free phone viewing in one compact design.",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "QY G"
+    }
+  ],
+  "artifacts": "rebuild"
+}

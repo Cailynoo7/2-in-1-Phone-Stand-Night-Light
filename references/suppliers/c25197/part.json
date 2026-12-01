@@ -1,0 +1,76 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-27T14:28:39.474Z",
+  "lcsc_code": "C25197",
+  "manufacturer": "UNI-ROYAL(厚声)",
+  "manufacturer_part_number": "0603WAF510KT5E",
+  "description": "5.1Ω ±1% 100mW 0603 Thick Film Resistor",
+  "category": "贴片电阻",
+  "package": "0603",
+  "jlcpcb_part_class": "basic",
+  "parameters": {
+    "Power(Watts)": "100mW",
+    "Resistance": "5.1Ω",
+    "Voltage Rating": "75V",
+    "Type": "Thick Film Resistor",
+    "Tolerance": "±1%",
+    "Temperature Coefficient": "±200ppm/°C",
+    "Operating Temperature": "-55°C~+155°C"
+  },
+  "lcsc_stock": null,
+  "price_breaks": [
+    {
+      "quantity": 100,
+      "unitPrice": 0.0264,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0208,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0178,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.0165,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50000,
+      "unitPrice": 0.0147,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.0044,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0035,
+      "currency": "USD"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.003,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.0028,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50000,
+      "unitPrice": 0.0025,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/25940.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25197",
+  "datasheet_file": "references/suppliers/c25197/c25197-datasheet.pdf"
+}

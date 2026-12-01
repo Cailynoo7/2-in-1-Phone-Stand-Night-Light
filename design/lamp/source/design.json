@@ -1,0 +1,1363 @@
+{
+  "schemaVersion": 1,
+  "units": "mm",
+  "coordinateFrame": "makit-world-z-up",
+  "targets": [
+    {
+      "id": "base",
+      "label": "base",
+      "cells": [
+        {
+          "id": "base",
+          "target": "base",
+          "order": 0,
+          "path": "design/lamp/source/parts/base/000-base.py",
+          "sha256": "780b71dd2f757d9c6847ef62e3779fe10f1a090abc36b46643dc19e099745f42"
+        }
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "deck",
+      "label": "deck",
+      "cells": [
+        {
+          "id": "deck",
+          "target": "deck",
+          "order": 0,
+          "path": "design/lamp/source/parts/deck/000-deck.py",
+          "sha256": "2631cf0ce20185a95a5cfce6c1c669d872303ca0301e59650bdd694a83cad60d"
+        }
+      ],
+      "dependencies": [
+        "base",
+        "bench",
+        "pole"
+      ]
+    },
+    {
+      "id": "pole",
+      "label": "pole",
+      "cells": [
+        {
+          "id": "pole",
+          "target": "pole",
+          "order": 0,
+          "path": "design/lamp/source/parts/pole/000-pole.py",
+          "sha256": "b8d71939f458b4f6512074a91c10f5f829c3b8a5db06e7999ba331505633d33d"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "bench",
+      "label": "bench",
+      "cells": [
+        {
+          "id": "bench",
+          "target": "bench",
+          "order": 0,
+          "path": "design/lamp/source/parts/bench/000-bench.py",
+          "sha256": "c0a02384b57daaf539ec466ccc199595744c2132c7829dcc29082878c90742c1"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "sign",
+      "label": "sign",
+      "cells": [
+        {
+          "id": "sign",
+          "target": "sign",
+          "order": 0,
+          "path": "design/lamp/source/parts/sign/000-sign.py",
+          "sha256": "7ce99acaccae90df2a8f63d14116ea74c578f49bc664d839f9f980052b8d8086"
+        }
+      ],
+      "dependencies": [
+        "base",
+        "pole"
+      ]
+    },
+    {
+      "id": "sign_insert",
+      "label": "sign_insert",
+      "cells": [
+        {
+          "id": "sign_insert",
+          "target": "sign_insert",
+          "order": 0,
+          "path": "design/lamp/source/parts/sign_insert/000-sign_insert.py",
+          "sha256": "ee9b27531fcb7e9b9f013defe9b36685efa8750eba35240c062fdf64d3457f22"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "shade",
+      "label": "shade",
+      "cells": [
+        {
+          "id": "shade",
+          "target": "shade",
+          "order": 0,
+          "path": "design/lamp/source/parts/shade/000-shade.py",
+          "sha256": "7cd335fa35483b064fc6b6674b688e01240179cfd473136c2b2bd55ef1d44f1d"
+        }
+      ],
+      "dependencies": [
+        "pole"
+      ]
+    },
+    {
+      "id": "diffuser",
+      "label": "diffuser",
+      "cells": [
+        {
+          "id": "diffuser",
+          "target": "diffuser",
+          "order": 0,
+          "path": "design/lamp/source/parts/diffuser/000-diffuser.py",
+          "sha256": "b8c9cae8cc9f1310e1a031428ac4610af617a3379ca2cef1af2858bdbce3a61c"
+        }
+      ],
+      "dependencies": [
+        "shade"
+      ]
+    },
+    {
+      "id": "route_graphic",
+      "label": "route_graphic",
+      "cells": [
+        {
+          "id": "route_graphic",
+          "target": "route_graphic",
+          "order": 0,
+          "path": "design/lamp/source/parts/route_graphic/000-route_graphic.py",
+          "sha256": "cc34592b418b5d93ce4c3d8d58c007ea85c11b346229dd1f5a663ec48c78a106"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "imports",
+      "label": "imports",
+      "cells": [
+        {
+          "id": "power_pcb",
+          "target": "imports",
+          "order": 0,
+          "path": "design/lamp/source/parts/imports/000-power_pcb.py",
+          "sha256": "5af9f0d30beecd995b531827dbecbf9a72fd6dd78e27251c7335e920dfd8d628"
+        },
+        {
+          "id": "led_pcb",
+          "target": "imports",
+          "order": 1,
+          "path": "design/lamp/source/parts/imports/001-led_pcb.py",
+          "sha256": "b9ff1301f9ade75dd1322d9b78e711117b347861cf522e9ecd1788d9e4fd32c5"
+        }
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "bench_pin_0",
+      "label": "bench_pin_0",
+      "cells": [
+        {
+          "id": "bench_pin_0",
+          "target": "bench_pin_0",
+          "order": 0,
+          "path": "design/lamp/source/parts/bench_pin_0/000-bench_pin_0.py",
+          "sha256": "3182386032b92bf89e04f1cad38adf43e90ab99f2b77b5d6007828943de8fff4"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "bench_pin_1",
+      "label": "bench_pin_1",
+      "cells": [
+        {
+          "id": "bench_pin_1",
+          "target": "bench_pin_1",
+          "order": 0,
+          "path": "design/lamp/source/parts/bench_pin_1/000-bench_pin_1.py",
+          "sha256": "db6078136cd8da30ed70a449fdc44267088d04808af1f306e86d2a4ee9710163"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "bench_pin_2",
+      "label": "bench_pin_2",
+      "cells": [
+        {
+          "id": "bench_pin_2",
+          "target": "bench_pin_2",
+          "order": 0,
+          "path": "design/lamp/source/parts/bench_pin_2/000-bench_pin_2.py",
+          "sha256": "0857ef8dceae3883a5e93007c1202a368391f00da966c44ddf61ea8347bf0d42"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "bench_pin_3",
+      "label": "bench_pin_3",
+      "cells": [
+        {
+          "id": "bench_pin_3",
+          "target": "bench_pin_3",
+          "order": 0,
+          "path": "design/lamp/source/parts/bench_pin_3/000-bench_pin_3.py",
+          "sha256": "a2a131f651feaafe5cd627efa4fa39cc98cef9b05a41d8329595f0e18b7559ba"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "bench_pin_4",
+      "label": "bench_pin_4",
+      "cells": [
+        {
+          "id": "bench_pin_4",
+          "target": "bench_pin_4",
+          "order": 0,
+          "path": "design/lamp/source/parts/bench_pin_4/000-bench_pin_4.py",
+          "sha256": "42741a90314d7339278f071b5f358eb42a22443f9d9ff55a5d526f7b311e8bcf"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "bench_pin_5",
+      "label": "bench_pin_5",
+      "cells": [
+        {
+          "id": "bench_pin_5",
+          "target": "bench_pin_5",
+          "order": 0,
+          "path": "design/lamp/source/parts/bench_pin_5/000-bench_pin_5.py",
+          "sha256": "c70d189c92e100ea0a24628b27c402dc032897742caaedf4ee00864178f49ff8"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "battery_cradle",
+      "label": "battery_cradle",
+      "cells": [
+        {
+          "id": "battery_cradle",
+          "target": "battery_cradle",
+          "order": 0,
+          "path": "design/lamp/source/parts/battery_cradle/000-battery_cradle.py",
+          "sha256": "5156979b96cbb416f3a8efe60ab90a193086fa3004b007dca1f08e6b9fe6f6ab"
+        }
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "battery_pad",
+      "label": "battery_pad",
+      "cells": [
+        {
+          "id": "battery_pad",
+          "target": "battery_pad",
+          "order": 0,
+          "path": "design/lamp/source/parts/battery_pad/000-battery_pad.py",
+          "sha256": "3d7dca2893b54de41c110e890d566ae9bed9500094b78a26d9946404df7fe0be"
+        }
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "battery",
+      "label": "battery",
+      "cells": [
+        {
+          "id": "battery",
+          "target": "battery",
+          "order": 0,
+          "path": "design/lamp/source/parts/battery/000-battery.py",
+          "sha256": "b12c85f926b008776e4b19c709425a21bb737e91f77eb1395877ed3d456f9ddb"
+        }
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "switch_cap",
+      "label": "switch_cap",
+      "cells": [
+        {
+          "id": "switch_cap",
+          "target": "switch_cap",
+          "order": 0,
+          "path": "design/lamp/source/parts/switch_cap/000-switch_cap.py",
+          "sha256": "b2109429a300baf7588d5bcf66db5f11a3dba73b518ed7e04ecf503c65b071b4"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "battery_insulation",
+      "label": "battery_insulation",
+      "cells": [
+        {
+          "id": "battery_insulation",
+          "target": "battery_insulation",
+          "order": 0,
+          "path": "design/lamp/source/parts/battery_insulation/000-battery_insulation.py",
+          "sha256": "259417d1ed4fd7be113daf9e2fbe07c2e956d7f1c7d2d441876c04c699a6fcba"
+        }
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "battery_ntc",
+      "label": "battery_ntc",
+      "cells": [
+        {
+          "id": "battery_ntc",
+          "target": "battery_ntc",
+          "order": 0,
+          "path": "design/lamp/source/parts/battery_ntc/000-battery_ntc.py",
+          "sha256": "803cf5f515bad4afc5ab3369ab0467fbf09a203fc1063f013dc3325338388425"
+        }
+      ],
+      "dependencies": []
+    }
+  ],
+  "objects": [
+    {
+      "id": "base",
+      "target": "base",
+      "label": "缩小版标准Type-C底座",
+      "material": "pla",
+      "kind": "generated",
+      "shapeHash": "a238dfbf2b7309ac592bd1b7715a1689d2246689cf95622fa1577db876fd6358",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "lid_screw_0",
+      "target": "base",
+      "label": "底盖固定螺丝",
+      "role": "fastener",
+      "kind": "generated",
+      "shapeHash": "7ce07de5c591e431efc0a0569e67198ec69cc1e9ba7fb76e83603e229597cb1e",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "lid_screw_1",
+      "target": "base",
+      "label": "底盖固定螺丝",
+      "role": "fastener",
+      "kind": "generated",
+      "shapeHash": "cd4675eb5f6c88e92825c840992d41a53283fe0255b83d93e12b61cb35289cde",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "power_screw_0",
+      "target": "base",
+      "label": "供电板固定螺丝",
+      "role": "fastener",
+      "kind": "generated",
+      "shapeHash": "fb07b3f50769558b564f182a77ab3dd41e8c5bd69508addbbeb4ca2fc8269c4d",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "power_screw_1",
+      "target": "base",
+      "label": "供电板固定螺丝",
+      "role": "fastener",
+      "kind": "generated",
+      "shapeHash": "2d1a934643bc8bd55aa1e674059fb06aaaa00da4eda6159e803ba4453d8ffdf0",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "deck",
+      "target": "deck",
+      "label": "缩小版连续圆角台面",
+      "material": "pla",
+      "kind": "generated",
+      "shapeHash": "dffc52c51a93fee5487cb9f5d4e2aa3cc76cf82703d25dc60e172c8130696b31",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          16.2
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "pole",
+      "target": "pole",
+      "label": "中空弯曲灯杆",
+      "material": "pla",
+      "kind": "generated",
+      "shapeHash": "6fb560b66a84e341693ec34fad3fe74a9d8f1aecebbd265f885ec1607e386d64",
+      "transform": {
+        "positionMm": [
+          -64.8,
+          6.3,
+          18.45
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "bench",
+      "target": "bench",
+      "label": "圆滑拱脚长椅",
+      "material": "pla",
+      "kind": "generated",
+      "shapeHash": "e7ba9c790b28c92381692646f08f076e01462d6d2906f3fb1fe6026a88e7a0bc",
+      "transform": {
+        "positionMm": [
+          22.5,
+          0,
+          18.45
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "sign",
+      "target": "sign",
+      "label": "双卡环抱杆站牌",
+      "material": "petg",
+      "kind": "generated",
+      "shapeHash": "7fda444656763655402cf5a0eabb5adb036535c1a04ed6a1a9d96acf68e7658f",
+      "transform": {
+        "positionMm": [
+          -64.8,
+          1.8,
+          129.6
+        ],
+        "rotationDeg": [
+          90,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "sign_insert",
+      "target": "sign_insert",
+      "label": "奶油色站牌面板",
+      "material": "pla",
+      "kind": "generated",
+      "shapeHash": "3f748d9a7b890a2d73c5e3c545cca99b721f06294b45f28f3578b7f3eae2340f",
+      "transform": {
+        "positionMm": [
+          -64.8,
+          -6.57,
+          129.6
+        ],
+        "rotationDeg": [
+          90,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "led_screw_0",
+      "target": "shade",
+      "label": "灯板固定螺丝",
+      "role": "fastener",
+      "kind": "generated",
+      "shapeHash": "3f9cb3069f43da2191d9a3113b04e9512f4f546325269a32d1478a43116bfd4e",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "led_screw_1",
+      "target": "shade",
+      "label": "灯板固定螺丝",
+      "role": "fastener",
+      "kind": "generated",
+      "shapeHash": "8710fa9dcab95b3b464cee4a6a5e1f994bc84a6a04decbac31d69de04a5538bf",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "shade",
+      "target": "shade",
+      "label": "带安装柱灯罩",
+      "material": "pla",
+      "kind": "generated",
+      "shapeHash": "72c2b1f3d718abc94dc59030db1228deb55dac8625635405fbb280d9d82cb456",
+      "transform": {
+        "positionMm": [
+          -5.4,
+          6.3,
+          199.8
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "diffuser",
+      "target": "diffuser",
+      "label": "乳白柔光罩",
+      "material": "petg",
+      "kind": "generated",
+      "shapeHash": "89fd01cee846532f8ab8541085708cba35332007e72d6347e685bf07eebeef56",
+      "transform": {
+        "positionMm": [
+          -5.4,
+          6.3,
+          199.62
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "route_graphic",
+      "target": "route_graphic",
+      "label": "紫色简化公交线路图",
+      "material": "pla",
+      "kind": "generated",
+      "shapeHash": "6b5ee8386b28dc58e6e1c7dc50009efb8dbb28cbaa92fd0dee69b1076f30db92",
+      "transform": {
+        "positionMm": [
+          -64.8,
+          -7.65,
+          129.6
+        ],
+        "rotationDeg": [
+          90,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "led_pcb",
+      "target": "imports",
+      "label": "led_pcb",
+      "kind": "imported",
+      "shapeHash": "dee3939939f42edf259bc18e8c8f24e6f2beacb207a6a8eb5852507308cb5bb7",
+      "transform": {
+        "positionMm": [
+          -105.4,
+          -93.7,
+          206.8
+        ],
+        "rotationDeg": [
+          180,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "power_pcb",
+      "target": "imports",
+      "label": "power_pcb",
+      "kind": "imported",
+      "shapeHash": "3c15ca8f8ea80e8d99f29b6802d7a30e1978d786a24fe99097b3ffb5e3c93d69",
+      "transform": {
+        "positionMm": [
+          -100,
+          126.85,
+          5.8
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "bench_pin_0",
+      "target": "bench_pin_0",
+      "label": "靠背紫色圆头销",
+      "material": "pla",
+      "kind": "generated",
+      "shapeHash": "9c5b843c6c9e47785ffe4e31b8d2372b9b10d004b58eebe642a6d753a636e73a",
+      "transform": {
+        "positionMm": [
+          69.75,
+          7.373841014785827,
+          64.87020000000001
+        ],
+        "rotationDeg": [
+          82,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "bench_pin_1",
+      "target": "bench_pin_1",
+      "label": "靠背紫色圆头销",
+      "material": "pla",
+      "kind": "generated",
+      "shapeHash": "a5ad894b5ece74af11eec4875ab04b7f66d2dd6a9f8bb3696485199a2c93776c",
+      "transform": {
+        "positionMm": [
+          -24.75,
+          7.373841014785827,
+          64.87020000000001
+        ],
+        "rotationDeg": [
+          82,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "bench_pin_2",
+      "target": "bench_pin_2",
+      "label": "靠背紫色圆头销",
+      "material": "pla",
+      "kind": "generated",
+      "shapeHash": "d988b67ff8edc677777074987a6b3cef1af03abe35af2aecd244e7f1eb095e74",
+      "transform": {
+        "positionMm": [
+          69.75,
+          9.271142283268112,
+          78.37020000000001
+        ],
+        "rotationDeg": [
+          82,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "bench_pin_3",
+      "target": "bench_pin_3",
+      "label": "靠背紫色圆头销",
+      "material": "pla",
+      "kind": "generated",
+      "shapeHash": "045babaa0469df5b1e2c3a3c971469866c0721123b0f20525ecee73420de1af0",
+      "transform": {
+        "positionMm": [
+          -24.75,
+          9.271142283268112,
+          78.37020000000001
+        ],
+        "rotationDeg": [
+          82,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "bench_pin_4",
+      "target": "bench_pin_4",
+      "label": "靠背紫色圆头销",
+      "material": "pla",
+      "kind": "generated",
+      "shapeHash": "3b5c1ac262478c390585200033f4e7bd83fe96e9193738219350c7313e7b2cba",
+      "transform": {
+        "positionMm": [
+          69.75,
+          11.168443551750398,
+          91.87020000000001
+        ],
+        "rotationDeg": [
+          82,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "bench_pin_5",
+      "target": "bench_pin_5",
+      "label": "靠背紫色圆头销",
+      "material": "pla",
+      "kind": "generated",
+      "shapeHash": "2d7df23b6e8a840c90083d3f72e46711ce88e997016f13db7c783cfacef1760a",
+      "transform": {
+        "positionMm": [
+          -24.75,
+          11.168443551750398,
+          91.87020000000001
+        ],
+        "rotationDeg": [
+          82,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "battery_cradle",
+      "target": "battery_cradle",
+      "label": "电池圆角绑带托架",
+      "material": "petg",
+      "kind": "generated",
+      "shapeHash": "bb463189ff249a56cf3826ddd58df660bdc349bdb4e040cc2eebf7b0d28b60d3",
+      "transform": {
+        "positionMm": [
+          18,
+          -13,
+          2.16
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "battery_pad",
+      "target": "battery_pad",
+      "label": "电池绝缘软垫",
+      "material": "silicone",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "c9ab24b9f71c0a62c7ac0e4da5180a67ae0fca68dbb5ee71181befda7b35123c",
+      "transform": {
+        "positionMm": [
+          18,
+          -13,
+          5.06
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "battery_pack",
+      "target": "battery",
+      "label": "1500mAh保护电池参考体",
+      "material": "aluminum",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "7d99ebe34532f484cc2e9a07947af286a62e47b11509ffcc0b011b1d1947b5d3",
+      "transform": {
+        "positionMm": [
+          18,
+          -13,
+          6.16
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "switch_cap",
+      "target": "switch_cap",
+      "label": "可拔式圆角开关帽",
+      "material": "petg",
+      "kind": "generated",
+      "shapeHash": "c7d119db6c7772d1550f95f4ceb247df34b82020dc46f223af3845400aa51879",
+      "transform": {
+        "positionMm": [
+          19,
+          32.85,
+          12.6
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "battery_insulation",
+      "target": "battery_insulation",
+      "label": "电池绝缘纸垫",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "e9dea79a2bad0ba15620517ea7459d2512d2ace77d75013cc07e809d0a5b6224",
+      "transform": {
+        "positionMm": [
+          18,
+          -13,
+          5.86
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "battery_ntc",
+      "target": "battery_ntc",
+      "label": "电池贴面温度探头",
+      "material": "resin",
+      "role": "reference",
+      "kind": "generated",
+      "shapeHash": "e3c0acfad33de5d360cc9b95868c495349edba189dc55200c2f1161990dd3287",
+      "transform": {
+        "positionMm": [
+          36,
+          -13,
+          13.16
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    }
+  ],
+  "assets": [
+    {
+      "id": "led_pcb",
+      "kind": "step",
+      "path": "design/lamp/source/assets/a678b3de30988ea5382f32c1904bce08b06d1f0a356320bbc903b081bf50deb0.step",
+      "sha256": "a678b3de30988ea5382f32c1904bce08b06d1f0a356320bbc903b081bf50deb0",
+      "label": "led_pcb",
+      "provenance": {
+        "sourcePath": ".work/pcb/led/release/package/assembly.step",
+        "declaredSha256": "a678b3de30988ea5382f32c1904bce08b06d1f0a356320bbc903b081bf50deb0"
+      }
+    },
+    {
+      "id": "power_pcb",
+      "kind": "step",
+      "path": "design/lamp/source/assets/8c7c7860777a4e544fd0b5445dd88cf030d6d4851fde78532869b5298ca3fd1a.step",
+      "sha256": "8c7c7860777a4e544fd0b5445dd88cf030d6d4851fde78532869b5298ca3fd1a",
+      "label": "power_pcb",
+      "provenance": {
+        "sourcePath": ".work/pcb/power/release/package/assembly.step",
+        "declaredSha256": "8c7c7860777a4e544fd0b5445dd88cf030d6d4851fde78532869b5298ca3fd1a"
+      }
+    }
+  ],
+  "fits": [
+    {
+      "kind": "compliant",
+      "budget_mm": 0.1,
+      "reason": "PETG C clips intentionally grip the 9 mm pole with 0.1 mm diametral interference",
+      "a": "sign",
+      "b": "pole"
+    },
+    {
+      "kind": "press_fit",
+      "budget_mm": 0.1,
+      "reason": "PETG socket 1.45 x 1.65 mm lightly grips the 1.5 mm switch actuator in X only; 0.05 mm total interference. Calibrate this small cap before fitting; never force the switch.",
+      "a": "switch_cap",
+      "b": "power_pcb"
+    }
+  ],
+  "updatedAt": "2026-12-01T10:44:52.796Z",
+  "parameters": {
+    "base": {
+      "base_width": 220,
+      "base_depth": 100,
+      "base_height": 18,
+      "base_edge_radius": 4,
+      "base_wall": 2.4,
+      "base_floor": 2.4,
+      "power_board_width": 58,
+      "power_board_depth": 30,
+      "power_board_y": 26.85,
+      "power_board_hole_x": 25,
+      "form_scale": 0.9,
+      "power_board_bottom": 5.8
+    },
+    "deck": {
+      "deck_width": 210,
+      "deck_depth": 90,
+      "deck_thickness": 2.5,
+      "deck_locator_floor": 2,
+      "deck_pole_socket_drop": 4,
+      "switch_x": 20,
+      "switch_y": 32.85,
+      "switch_slot_length": 10,
+      "switch_slot_width": 5.5
+    },
+    "pole": {
+      "pole_radius": 5,
+      "pole_wire_bore": 5,
+      "pole_straight_height": 221.5,
+      "pole_bend_radius": 33,
+      "pole_foot_height": 35,
+      "pole_foot_radius": 10,
+      "pole_locator_diameter": 10,
+      "pole_locator_length": 4,
+      "pole_locator_diametral_clearance": 0.4,
+      "pole_locator_tip_chamfer": 0.4,
+      "pole_head_thread_diameter": 12,
+      "pole_head_thread_pitch": 1.8,
+      "pole_head_thread_length": 5.5,
+      "pole_head_thread_depth": 0.7,
+      "pole_head_thread_radial_clearance": 0.25,
+      "pole_head_stop_radius": 8.2,
+      "pole_head_stop_height": 1.2
+    },
+    "bench": {
+      "bench_length": 135,
+      "bench_seat_depth": 38,
+      "bench_seat_height": 39,
+      "bench_slat_thickness": 7,
+      "bench_back_height": 45,
+      "bench_leg_radius": 5,
+      "bench_leg_span": 105,
+      "bench_cushion_thickness": 9,
+      "bench_back_lean": 8,
+      "bench_detail_hole": 2.6,
+      "bench_seat_bar_pitch": 17,
+      "bench_arch_rise": 31,
+      "bench_arch_bottom": 2,
+      "bench_arch_edge_radius": 4.5,
+      "bench_foot_blend_radius": 0.8,
+      "bench_foot_half_length": 8.5,
+      "bench_foot_half_depth": 7.5,
+      "bench_locator_diameter": 4,
+      "bench_locator_length": 4,
+      "bench_locator_diametral_clearance": 0.4,
+      "bench_locator_tip_chamfer": 0.4
+    },
+    "sign": {
+      "sign_width": 38,
+      "sign_height": 68,
+      "sign_depth": 12,
+      "sign_corner_radius": 8,
+      "sign_clip_diametral_grip": 0.1,
+      "sign_clip_wall": 1.4,
+      "sign_clip_wrap_angle": 240,
+      "sign_clip_band_height": 7,
+      "sign_clip_center_spacing": 17,
+      "sign_clip_tip_radius": 0.6,
+      "sign_clip_axis_offset": -5
+    },
+    "sign_insert": {
+      "insert_width": 28.5,
+      "insert_height": 58.5,
+      "insert_thickness": 1.2
+    },
+    "shade": {
+      "shade_radius": 25,
+      "shade_height": 20,
+      "shade_wall": 2.4,
+      "shade_head_socket_outer_radius": 8.6,
+      "shade_lower_thread_diameter": 42,
+      "shade_lower_thread_pitch": 2.2,
+      "shade_lower_thread_length": 4.5,
+      "shade_lower_thread_depth": 0.7,
+      "shade_lower_thread_radial_clearance": 0.25,
+      "shade_lower_thread_start": 0.3,
+      "lamp_head_scale": 0.9
+    },
+    "diffuser": {
+      "diffuser_radius": 21.8,
+      "diffuser_depth": 22,
+      "diffuser_wall": 1.2,
+      "diffuser_neck_inner_radius": 18.2,
+      "diffuser_neck_height": 5.5,
+      "diffuser_thread_shoulder_thickness": 1.2
+    },
+    "route_graphic": {
+      "route_width": 20,
+      "route_height": 44,
+      "route_thickness": 0.8,
+      "route_line_width": 1.4
+    },
+    "imports": {},
+    "bench_pin_0": {
+      "cap_radius": 1.7,
+      "stem_radius": 1.05,
+      "stem_length": 2
+    },
+    "bench_pin_1": {
+      "cap_radius": 1.7,
+      "stem_radius": 1.05,
+      "stem_length": 2
+    },
+    "bench_pin_2": {
+      "cap_radius": 1.7,
+      "stem_radius": 1.05,
+      "stem_length": 2
+    },
+    "bench_pin_3": {
+      "cap_radius": 1.7,
+      "stem_radius": 1.05,
+      "stem_length": 2
+    },
+    "bench_pin_4": {
+      "cap_radius": 1.7,
+      "stem_radius": 1.05,
+      "stem_length": 2
+    },
+    "bench_pin_5": {
+      "cap_radius": 1.7,
+      "stem_radius": 1.05,
+      "stem_length": 2
+    },
+    "battery_cradle": {
+      "cradle_plate_thickness": 1.2,
+      "cradle_strap_underpass": 1.7,
+      "cradle_pocket_length": 64,
+      "cradle_pocket_width": 40,
+      "cradle_wall": 2,
+      "cradle_wall_height": 6.8,
+      "cradle_strap_slot_length": 12,
+      "cradle_strap_slot_width": 2
+    },
+    "battery_pad": {
+      "pad_length": 62,
+      "pad_width": 37,
+      "pad_thickness": 0.8
+    },
+    "battery": {
+      "battery_reference_extra_thickness": 0
+    },
+    "switch_cap": {
+      "switch_cap_length": 13,
+      "switch_cap_width": 7.5,
+      "switch_cap_head_thickness": 2.5,
+      "switch_cap_waist": 4.4,
+      "switch_cap_socket": 1.45,
+      "switch_cap_socket_depth": 2.5,
+      "switch_cap_stem_height": 6.05,
+      "switch_cap_socket_width": 1.65
+    },
+    "battery_insulation": {
+      "battery_paper_length": 62,
+      "battery_paper_width": 37,
+      "battery_paper_thickness": 0.3
+    },
+    "battery_ntc": {
+      "ntc_reference_extra_diameter": 0
+    }
+  }
+}

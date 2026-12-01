@@ -1,0 +1,85 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T07:33:26.428Z",
+  "lcsc_code": "C404500",
+  "manufacturer": "TDK",
+  "manufacturer_part_number": "VLS6045EX-1R0N",
+  "description": "1uH ±30% 12A",
+  "category": "功率电感",
+  "package": "SMD,6x6mm",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Current Rating": "6A",
+    "Inductance": "1uH",
+    "Tolerance": "±30%",
+    "Current - Saturation(Isat)": "12A",
+    "DC Resistance(DCR)": "6mΩ",
+    "Application Grade": "Consumer grade"
+  },
+  "lcsc_stock": 1454,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 0.5504,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.48,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.4448,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1500,
+      "unitPrice": 0.4184,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.3973,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 4500,
+      "unitPrice": 0.3868,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.0896,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.0781,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.0724,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1500,
+      "unitPrice": 0.0681,
+      "currency": "USD"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.0647,
+      "currency": "USD"
+    },
+    {
+      "quantity": 4500,
+      "unitPrice": 0.063,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/392027.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/a256e417242218601e919cb125a60f5a.pdf?productCode=C404500",
+  "datasheet_file": "references/suppliers/c404500/c404500-datasheet.pdf"
+}

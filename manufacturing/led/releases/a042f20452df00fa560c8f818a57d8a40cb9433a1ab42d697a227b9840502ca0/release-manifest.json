@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "releaseId": "a042f20452df00fa560c8f818a57d8a40cb9433a1ab42d697a227b9840502ca0",
+  "designId": "led",
+  "buildId": "bafc836176169ce27df87341a6713f0bcc85fdd04a6551ac17ef95e07d6cbbe4",
+  "candidateId": "e14640e6b488d7ec830dc612100c9627b203b9394d5ed65556a550b65263fe3d",
+  "approvedAt": "2026-11-27T14:43:46.973Z",
+  "sections": [
+    {
+      "id": "fabrication",
+      "status": "ready",
+      "files": [
+        "drill/board-NPTH.drl",
+        "drill/board-PTH.drl",
+        "drill/led-drill-report.txt",
+        "gerbers/board-B_Cu.gbl",
+        "gerbers/board-B_Mask.gbs",
+        "gerbers/board-B_Paste.gbp",
+        "gerbers/board-B_Silkscreen.gbo",
+        "gerbers/board-Edge_Cuts.gm1",
+        "gerbers/board-F_Cu.gtl",
+        "gerbers/board-F_Mask.gts",
+        "gerbers/board-F_Paste.gtp",
+        "gerbers/board-F_Silkscreen.gto",
+        "gerbers/board-job.gbrjob"
+      ],
+      "blockingCodes": []
+    },
+    {
+      "id": "assembly",
+      "status": "ready",
+      "files": [
+        "jlc-smt-bom.csv",
+        "jlc-smt-placement.csv"
+      ],
+      "blockingCodes": []
+    },
+    {
+      "id": "mechanical",
+      "status": "ready",
+      "files": [
+        "assembly.glb",
+        "assembly.step"
+      ],
+      "blockingCodes": []
+    }
+  ],
+  "package": [
+    {
+      "path": "assembly.glb",
+      "sha256": "443684041a555f880ddea4e646ae3bb4a455d90c842357f31f9b73b1534094fa",
+      "sizeBytes": 10427744
+    },
+    {
+      "path": "assembly.step",
+      "sha256": "a678b3de30988ea5382f32c1904bce08b06d1f0a356320bbc903b081bf50deb0",
+      "sizeBytes": 3713000
+    },
+    {
+      "path": "circuit.json",
+      "sha256": "700c0d8486dd1cb07026b537660fc09a3fb9cd0640118c7a9267f94adfc4e697",
+      "sizeBytes": 269018
+    },
+    {
+      "path": "drill/board-NPTH.drl",
+      "sha256": "827f7487050373b97a8459802417bfa7b7d01941902f815a88f9de9c2a2e8d6e",
+      "sizeBytes": 355
+    },
+    {
+      "path": "drill/board-PTH.drl",
+      "sha256": "886b1d5f90fa9e9e6e9bddc21e7110f956d52562eeb47988e63a097afe66ddf3",
+      "sizeBytes": 417
+    },
+    {
+      "path": "drill/led-drill-report.txt",
+      "sha256": "c24866df7c27e1f874f242df155015f70853ea323a209b541334628ce39e1b1a",
+      "sizeBytes": 674
+    },
+    {
+      "path": "gerbers/board-B_Cu.gbl",
+      "sha256": "6d6d713ae8c6dc79c518b4e2fc987288ee8bc1552b20df2f5a18dd9621acabd1",
+      "sizeBytes": 18605
+    },
+    {
+      "path": "gerbers/board-B_Mask.gbs",
+      "sha256": "bc4c95cc43109ca66c19b9963ae6d9095111d8a7ec9ce1e9d7b827cfbaa12459",
+      "sizeBytes": 660
+    },
+    {
+      "path": "gerbers/board-B_Paste.gbp",
+      "sha256": "5d13d155798902992a0d409047e689ea1e71c6f6d55100fdce2ecf4f54b3a8e9",
+      "sizeBytes": 450
+    },
+    {
+      "path": "gerbers/board-B_Silkscreen.gbo",
+      "sha256": "2927070e2eea79cd6c42b882b9456f3a1de01e152ec750aa34ffa929c189e054",
+      "sizeBytes": 451
+    },
+    {
+      "path": "gerbers/board-Edge_Cuts.gm1",
+      "sha256": "c8caf7105ae6f33693a9efb72b4fcc173d39fea1c39aec2c3bd0eca19751dad2",
+      "sizeBytes": 7080
+    },
+    {
+      "path": "gerbers/board-F_Cu.gtl",
+      "sha256": "368041d932a4e0f8179c002754d2598297eaa4599f08d6bc0dc2d93cb5c95177",
+      "sizeBytes": 40376
+    },
+    {
+      "path": "gerbers/board-F_Mask.gts",
+      "sha256": "ea1223448b97c397c9b6dd2d0c905e04f2cd4f27da6a7458e17f78cea5cc8876",
+      "sizeBytes": 1634
+    },
+    {
+      "path": "gerbers/board-F_Paste.gtp",
+      "sha256": "c1628e1f0950e5edade647ac72d0f3b3826a4d8ad4f7040936efbb5c76deb91e",
+      "sizeBytes": 1419
+    },
+    {
+      "path": "gerbers/board-F_Silkscreen.gto",
+      "sha256": "8281792ece9b1b7c863c74cbfa1e263f1105fdc2d5d8a9ebc66fabf22f655ed9",
+      "sizeBytes": 4652
+    },
+    {
+      "path": "gerbers/board-job.gbrjob",
+      "sha256": "6394d0be22dfc2f0007dbcd4e830dd0591be2d1d3eefd2a0edd82d4f0accf896",
+      "sizeBytes": 2656
+    },
+    {
+      "path": "jlc-smt-bom.csv",
+      "sha256": "aa1612c451e93d09b111d32b4569cc296efc2d633dfe8745feda984e6b0a473c",
+      "sizeBytes": 72
+    },
+    {
+      "path": "jlc-smt-placement.csv",
+      "sha256": "9f7341ff1e2e3b6c2c0d7cb9ba2dfdac47befb92965ff74f99c129c23e83ff30",
+      "sizeBytes": 83
+    },
+    {
+      "path": "manifest.json",
+      "sha256": "d34e72d8bb19e20568e3cc9fbd51333aad800e5bd98d91f3068d86248cb993ae",
+      "sizeBytes": 14608
+    },
+    {
+      "path": "previews/gerber-bottom.png",
+      "sha256": "340301f73093617911033bccb3b1d7f969f5d11fe8148389e9d40a5602eb5889",
+      "sizeBytes": 39193
+    },
+    {
+      "path": "previews/gerber-bottom.svg",
+      "sha256": "c75916fd7ae595b3da3b43d656e8393d2bd202ea307f206393be1fdb53ad3c8c",
+      "sizeBytes": 21576
+    },
+    {
+      "path": "previews/gerber-top.png",
+      "sha256": "f5145ca103dc271e23c3c6b9c61c3bc4cdd66ac21aac5caed8860665716d0a5a",
+      "sizeBytes": 79573
+    },
+    {
+      "path": "previews/gerber-top.svg",
+      "sha256": "133c9103f609e5d4814bf1f25516e9d199149ed289e11ac17ab3cfa90d368206",
+      "sizeBytes": 47339
+    }
+  ]
+}

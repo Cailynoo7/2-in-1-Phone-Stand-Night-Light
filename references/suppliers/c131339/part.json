@@ -1,0 +1,96 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T07:28:47.354Z",
+  "lcsc_code": "C131339",
+  "manufacturer": "JST",
+  "manufacturer_part_number": "B3B-PH-K-S(LF)(SN)",
+  "description": "Connector Header 3 position 2mm Pitch 2A Through Hole -25°C~+85°C",
+  "category": "线对板针座",
+  "package": "Through Hole,P=2mm",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Connector Type": "Through Hole",
+    "Reference Series": "PH",
+    "Voltage Rating (Max)": "100V",
+    "Contact Material": "Brass",
+    "Number of PINs Per Row": "3",
+    "Number of Rows": "1",
+    "Pitch": "2mm",
+    "Flame Retardant Rating": "UL94V-0",
+    "Current Rating": "2A",
+    "Supplementary Features": "Kinked Pin",
+    "Operating Temperature": "-25°C~+85°C",
+    "Contact Plating": "Tin",
+    "Number of PINs": "3P",
+    "Plastic Material": "PA66",
+    "Color": "White",
+    "X-Length of Bottom Edge on Board (Spacing Line)": "7.9mm",
+    "Pin Structure": "1x3P"
+  },
+  "lcsc_stock": 7636,
+  "price_breaks": [
+    {
+      "quantity": 10,
+      "unitPrice": 0.2205,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.1764,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 300,
+      "unitPrice": 0.1537,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.1351,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.1285,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.1241,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.0365,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.0292,
+      "currency": "USD"
+    },
+    {
+      "quantity": 300,
+      "unitPrice": 0.0255,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0224,
+      "currency": "USD"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0213,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.0206,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/142632.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/6324c8615b21464c92f0a46fe6f6545c.pdf?productCode=C131339",
+  "datasheet_file": "references/suppliers/c131339/c131339-datasheet.pdf"
+}

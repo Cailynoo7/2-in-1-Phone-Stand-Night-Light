@@ -1,0 +1,92 @@
+{
+  "requirements": {
+    "product_class": {
+      "value": "electronic",
+      "source": "default"
+    },
+    "product_name": {
+      "value": "卡通公交站牌台灯",
+      "source": "user"
+    },
+    "design_direction": {
+      "value": "参考图：粉紫色弯杆路灯与公交站牌、奶黄色双人靠背长椅、共用胶囊底座，圆润可爱塑料质感",
+      "source": "user"
+    },
+    "power": {
+      "value": "USB供电",
+      "source": "user"
+    },
+    "power_input": {
+      "value": "USB-C 5V输入；内置可充电电池，支持插线使用与电池使用",
+      "source": "default"
+    },
+    "base_size_mm": {
+      "value": [
+        198,
+        90,
+        16.2
+      ],
+      "source": "user"
+    },
+    "overall_height_mm": {
+      "value": 252,
+      "source": "user"
+    },
+    "bench_length_mm": {
+      "value": 121.5,
+      "source": "user"
+    },
+    "lighting": {
+      "value": "灯头向下照射长椅",
+      "source": "user"
+    },
+    "light_temperature_k": {
+      "value": [
+        3000,
+        3200
+      ],
+      "source": "default"
+    },
+    "use": {
+      "value": "桌面氛围照明",
+      "source": "default"
+    },
+    "custom_pcb": {
+      "value": "用户要求构建板子；底座USB-C供电板和灯头LED板",
+      "source": "user"
+    },
+    "manufacturing_method": {
+      "value": "fdm",
+      "source": "default"
+    },
+    "rechargeable_operation": {
+      "value": "既能充电使用，也能插着USB线使用；插USB时可同时照明和充电",
+      "source": "user"
+    },
+    "battery_architecture": {
+      "value": "单节3.7V锂电池包，4.2V充满，带保护；充电电源路径管理与稳压5V灯板供电",
+      "source": "default"
+    },
+    "lamp_switch": {
+      "value": "底座设置独立实体灯开关，关灯时仍可给电池充电",
+      "source": "default"
+    },
+    "battery_runtime_target_hours": {
+      "value": 4,
+      "source": "user"
+    },
+    "preserve_base_envelope_priority": {
+      "value": "主体与上下灯罩均在v9原型基础上缩小10%；电池、电路板及标准Type-C接口按实物尺寸布局，灯罩内部保留实物灯板与灯杆连接适配",
+      "source": "user"
+    },
+    "usb_port_geometry": {
+      "value": "标准Type-C圆角孔，接口和实际插头不缩放，校准供电板与接口位置",
+      "source": "user"
+    },
+    "lamp_shade_scale": {
+      "value": 0.9,
+      "source": "user"
+    }
+  },
+  "open_questions": []
+}

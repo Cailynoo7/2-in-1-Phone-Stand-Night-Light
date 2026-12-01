@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "releases": [
+    {
+      "releaseId": "a042f20452df00fa560c8f818a57d8a40cb9433a1ab42d697a227b9840502ca0",
+      "designId": "led",
+      "buildId": "bafc836176169ce27df87341a6713f0bcc85fdd04a6551ac17ef95e07d6cbbe4",
+      "candidateId": "e14640e6b488d7ec830dc612100c9627b203b9394d5ed65556a550b65263fe3d",
+      "approvedAt": "2026-11-27T14:43:46.973Z"
+    }
+  ]
+}

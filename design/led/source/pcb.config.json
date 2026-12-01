@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "title": "公交站灯 led",
+  "manufacturing": {
+    "name": "2-layer FR4 1oz prototype",
+    "layers": 2,
+    "copperThicknessOz": {
+      "outer": 1
+    },
+    "finishedThicknessMm": 1.6,
+    "defaultTraceWidthMm": 0.3,
+    "absoluteMinimumTraceWidthMm": 0.15,
+    "absoluteMinimumCopperClearanceMm": 0.15,
+    "preferredRoutingClearanceMm": 0.2,
+    "copperToBoardEdgeMm": 0.3,
+    "via": {
+      "diameterMm": 0.6,
+      "drillMm": 0.3
+    },
+    "waveSolderVia": {
+      "diameterMm": 0.9,
+      "drillMm": 0.5
+    }
+  },
+  "netClasses": {
+    "signal": {
+      "nominalWidthMm": 0.3,
+      "minimumWidthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    "cpu_io": {
+      "nominalWidthMm": 0.3,
+      "minimumWidthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    "power": {
+      "nominalWidthMm": 0.3,
+      "minimumWidthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    "high_current": {
+      "nominalWidthMm": 0.3,
+      "minimumWidthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    "ground": {
+      "nominalWidthMm": 0.3,
+      "minimumWidthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    "sensitive_analog": {
+      "nominalWidthMm": 0.3,
+      "minimumWidthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    "clock_high_speed": {
+      "nominalWidthMm": 0.3,
+      "minimumWidthMm": 0.2,
+      "clearanceMm": 0.2
+    },
+    "differential_pair": {
+      "nominalWidthMm": 0.3,
+      "minimumWidthMm": 0.2,
+      "clearanceMm": 0.2
+    }
+  },
+  "nets": {
+    "VBUS": {
+      "class": "power",
+      "rationale": "六路LED预计总电流不超过140mA"
+    },
+    "GND": {
+      "class": "ground"
+    },
+    "LED1": {
+      "class": "signal"
+    },
+    "LED2": {
+      "class": "signal"
+    },
+    "LED3": {
+      "class": "signal"
+    },
+    "LED4": {
+      "class": "signal"
+    },
+    "LED5": {
+      "class": "signal"
+    },
+    "LED6": {
+      "class": "signal"
+    }
+  },
+  "footprintExceptions": [],
+  "copperPours": {
+    "enabled": true,
+    "groundLayers": [
+      "top",
+      "bottom"
+    ],
+    "planeLayers": [],
+    "clearanceMm": 0.2,
+    "padMarginMm": 0.2,
+    "traceMarginMm": 0.2,
+    "boardEdgeMarginMm": 0.4,
+    "cutoutMarginMm": 0,
+    "removeIslands": true
+  },
+  "stitchingVias": [],
+  "copperAreas": [],
+  "traces": [],
+  "lengthMatchGroups": [],
+  "keepouts": [
+    {
+      "name": "H1_CLEAR",
+      "purpose": "mounting_hole",
+      "shape": "circle",
+      "xMm": -11,
+      "yMm": 0,
+      "radiusMm": 2.5,
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "rationale": "M2装配头部与孔周围铜箔间隔"
+    },
+    {
+      "name": "H2_CLEAR",
+      "purpose": "mounting_hole",
+      "shape": "circle",
+      "xMm": 11,
+      "yMm": 0,
+      "radiusMm": 2.5,
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "rationale": "M2装配头部与孔周围铜箔间隔"
+    }
+  ],
+  "allowedOverlaps": [],
+  "allowedViaInPadComponents": [],
+  "pcbRuleExceptions": [],
+  "componentOrientations": [
+    {
+      "componentRef": "J3",
+      "vertical": true,
+      "rationale": "内部PH插头垂直插入，装配时PCB顶面朝下"
+    }
+  ],
+  "bomBindings": [
+    {
+      "bomItemId": "warm_led",
+      "designators": [
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "led_resistor",
+      "designators": [
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "wire_connector",
+      "designators": [
+        "J3"
+      ],
+      "populate": true
+    }
+  ]
+}

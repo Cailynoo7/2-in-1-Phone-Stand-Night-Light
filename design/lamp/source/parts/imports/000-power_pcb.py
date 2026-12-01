@@ -1,0 +1,1 @@
+publish("power_pcb", asset("design/lamp/source/assets/8c7c7860777a4e544fd0b5445dd88cf030d6d4851fde78532869b5298ca3fd1a.step"), "power_pcb")

@@ -1,0 +1,6 @@
+l=param('pad_length',62)
+w=param('pad_width',37)
+t=param('pad_thickness',0.8)
+s=extrude(RectangleRounded(l,w,1),t)
+s.color=srgb('#E8E8E6')
+publish('battery_pad',s,'电池绝缘软垫',material='silicone',role='reference')

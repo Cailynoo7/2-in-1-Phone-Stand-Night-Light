@@ -1,0 +1,76 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-27T14:29:17.829Z",
+  "lcsc_code": "C17408",
+  "manufacturer": "UNI-ROYAL(厚声)",
+  "manufacturer_part_number": "0805W8F1000T5E",
+  "description": "100Ω ±1% 125mW 0805 Thick Film Resistor",
+  "category": "贴片电阻",
+  "package": "0805",
+  "jlcpcb_part_class": "basic",
+  "parameters": {
+    "Power(Watts)": "125mW",
+    "Resistance": "100Ω",
+    "Voltage Rating": "150V",
+    "Type": "Thick Film Resistor",
+    "Temperature Coefficient": "±100ppm/°C",
+    "Tolerance": "±1%",
+    "Operating Temperature": "-55°C~+155°C"
+  },
+  "lcsc_stock": 32945,
+  "price_breaks": [
+    {
+      "quantity": 100,
+      "unitPrice": 0.0197,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0142,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0108,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.0093,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50000,
+      "unitPrice": 0.008,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.0033,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0024,
+      "currency": "USD"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0018,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10000,
+      "unitPrice": 0.0016,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50000,
+      "unitPrice": 0.0014,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/18096.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C17408",
+  "datasheet_file": "references/suppliers/c17408/c17408-datasheet.pdf"
+}

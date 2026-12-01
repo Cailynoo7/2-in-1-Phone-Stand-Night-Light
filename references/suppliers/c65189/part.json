@@ -1,0 +1,91 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T07:42:47.981Z",
+  "lcsc_code": "C65189",
+  "manufacturer": "Nexperia(安世)",
+  "manufacturer_part_number": "2N7002,215",
+  "description": "N-Channel 60V 300mA 830mW Surface Mount SOT-23",
+  "category": "场效应管(MOSFET)",
+  "package": "SOT-23",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Output Capacitance(Coss)": "6.8pF",
+    "Ciss-Input Capacitance": "50pF",
+    "Pd - Power Dissipation": "830mW",
+    "Operating Temperature": "-65°C~+150°C",
+    "Drain to Source Voltage": "60V",
+    "Current - Continuous Drain(Id)": "300mA",
+    "Reverse Transfer Capacitance (Crss)": "3.5pF",
+    "RDS(on)": "5Ω@10V",
+    "Number": "1 N-channel",
+    "Vgs": "±30V",
+    "Gate Threshold Voltage (Vgs(th))": "2.5V",
+    "Type": "N-Channel"
+  },
+  "lcsc_stock": 7900,
+  "price_breaks": [
+    {
+      "quantity": 50,
+      "unitPrice": 0.095,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.0718,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.0614,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 6000,
+      "unitPrice": 0.0537,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 24000,
+      "unitPrice": 0.0506,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 51000,
+      "unitPrice": 0.0485,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.0158,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.0119,
+      "currency": "USD"
+    },
+    {
+      "quantity": 3000,
+      "unitPrice": 0.0102,
+      "currency": "USD"
+    },
+    {
+      "quantity": 6000,
+      "unitPrice": 0.0089,
+      "currency": "USD"
+    },
+    {
+      "quantity": 24000,
+      "unitPrice": 0.0084,
+      "currency": "USD"
+    },
+    {
+      "quantity": 51000,
+      "unitPrice": 0.0081,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/66260.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/5799b048ec886fff0aa915589422b872.pdf?productCode=C65189",
+  "datasheet_file": "references/suppliers/c65189/c65189-datasheet.pdf"
+}

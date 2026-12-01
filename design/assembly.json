@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 2,
+  "coordinateFrame": "makit-world-z-up",
+  "placements": {},
+  "fits": [],
+  "steps": [
+    {
+      "title": "放好底座并核对标准Type-C孔",
+      "note": "正面-Y，USB在背面+Y。两板先由代焊方回流并裸板限流测试。",
+      "parts": [
+        "lamp:base"
+      ]
+    },
+    {
+      "title": "倾斜装入供电板并对准USB口",
+      "note": "按v11取板路径反向装入，USB朝后；最终板中心(0,26.85)，底面z5.8。",
+      "parts": [
+        "lamp:power_pcb"
+      ],
+      "from": "+z"
+    },
+    {
+      "title": "轻紧两颗供电板螺丝",
+      "note": "M2×5，不强拧打印螺孔。",
+      "parts": [
+        "lamp:power_screw_0",
+        "lamp:power_screw_1"
+      ],
+      "from": "+z"
+    },
+    {
+      "title": "穿好绑带并固定电池托架",
+      "note": "另购10×150mm、厚≤1.5mm绑带先穿12×1.7mm通道。两侧平底薄胶固定，中心(18,-13)，不要堵槽。",
+      "parts": [
+        "lamp:battery_cradle"
+      ],
+      "from": "+z"
+    },
+    {
+      "title": "铺软垫和绝缘纸",
+      "note": "0.8mm软垫、0.3mm绝缘纸裁成62×37mm。",
+      "parts": [
+        "lamp:battery_pad",
+        "lamp:battery_insulation"
+      ],
+      "from": "+z"
+    },
+    {
+      "title": "放入电池并固定贴面探头",
+      "note": "绑带留约1mm松量，搭接头放托架前侧竖面。NTC贴电池右侧宽面；PH3为1正、2地、3温度，探头另一端并地。",
+      "parts": [
+        "lamp:battery_pack",
+        "lamp:battery_ntc"
+      ],
+      "from": "+z"
+    },
+    {
+      "title": "就位台面与空心灯杆",
+      "note": "先试配，少量环氧胶固定灯杆定位段，不堵5mm线道；正式合盖前完成穿线。",
+      "parts": [
+        "lamp:deck",
+        "lamp:pole"
+      ],
+      "from": "+z"
+    },
+    {
+      "title": "装上灯罩并穿灯线",
+      "note": "先空罩旋紧灯杆止挡。取下PH2一端塑壳，穿400mm灯线后复原，1脚5V、2脚GND。",
+      "parts": [
+        "lamp:shade"
+      ],
+      "from": "+z"
+    },
+    {
+      "title": "固定灯板并接线",
+      "note": "M2×5两颗，灯板朝下。用少量中性硅胶留松弛线作应力释放。",
+      "parts": [
+        "lamp:led_pcb",
+        "lamp:led_screw_0",
+        "lamp:led_screw_1"
+      ],
+      "from": "-z"
+    },
+    {
+      "title": "旋入乳白柔光罩",
+      "note": "螺纹不涂胶，手拧轻紧；导线不得随灯罩扭转。 v11下罩使用Ø37.8×2.2mm螺纹，不与v10灯罩混搭。",
+      "parts": [
+        "lamp:diffuser"
+      ],
+      "from": "-z"
+    },
+    {
+      "title": "定位长椅并固定饰销",
+      "note": "四脚定位销插入盲孔，少量环氧胶；六颗紫色装饰销薄胶固定。",
+      "parts": [
+        "lamp:bench",
+        "lamp:bench_pin_0",
+        "lamp:bench_pin_1",
+        "lamp:bench_pin_2",
+        "lamp:bench_pin_3",
+        "lamp:bench_pin_4",
+        "lamp:bench_pin_5"
+      ],
+      "from": "+z"
+    },
+    {
+      "title": "卡上站牌并装面板",
+      "note": "PETG双C卡环均匀卡入，不硬掰、不涂胶；内板与线路条用薄胶。",
+      "parts": [
+        "lamp:sign",
+        "lamp:sign_insert",
+        "lamp:route_graphic"
+      ],
+      "from": "-y"
+    },
+    {
+      "title": "整理线束并合盖",
+      "note": "断USB和电池检查线束，不压电池/螺柱。复接插头后M3×10两颗从底面轻紧；另贴四只脚垫避开螺丝。",
+      "parts": [
+        "lamp:lid_screw_0",
+        "lamp:lid_screw_1"
+      ],
+      "from": "-z"
+    },
+    {
+      "title": "装开关帽并完成首样验收",
+      "note": "PETG套孔偏紧先清理，不能强压拨杆。测试USB正反插、边充边亮、关灯充电、NTC故障、充满终止、温升及满电≥4小时照明。",
+      "parts": [
+        "lamp:switch_cap"
+      ],
+      "from": "+z"
+    }
+  ],
+  "updatedAt": "2026-12-01T10:46:59.645Z"
+}

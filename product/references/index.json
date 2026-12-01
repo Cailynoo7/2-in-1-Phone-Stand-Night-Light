@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "file": "first-build-assembly.md",
+      "sha256": "aca683e63448bb12c6f0eef079372fabc4278309a7ba201601841ada7d72c521",
+      "bytes": 8305,
+      "addedAt": "2026-12-01T06:38:32.108Z",
+      "share": false
+    },
+    {
+      "file": "rechargeable-v9-research.md",
+      "sha256": "9c83504f24d117a4f171bdf7f44537f2aa33833ee9adeeb95de3005dbe4c461f",
+      "bytes": 5189,
+      "addedAt": "2026-12-01T07:33:56.314Z",
+      "share": false
+    },
+    {
+      "file": "uploads/20261127T142416385Z-1-3d.png",
+      "sha256": "6c6844388a6dab06bda2331b2b415d82800ebda756cba3d00e849a7384578fd0",
+      "bytes": 3015702,
+      "addedAt": "2026-11-27T14:24:16.390Z",
+      "share": false
+    },
+    {
+      "file": "v10-first-build-assembly.md",
+      "sha256": "6b1dd9fa50215e89367de35c4481b9fb93a79e7eb08b0e1ef60e31a6b60ff12c",
+      "bytes": 5822,
+      "addedAt": "2026-12-01T09:44:33.464Z",
+      "share": false
+    },
+    {
+      "file": "v10-power-design.md",
+      "sha256": "7db770074e2b241400156ecd8b8dafe947e678c8b9b85c34f4baee7286af4fa5",
+      "bytes": 4941,
+      "addedAt": "2026-12-01T09:44:12.930Z",
+      "share": false
+    },
+    {
+      "file": "v11-first-build-assembly.md",
+      "sha256": "585f2e5dda913d6b33db31233415c8dd5ae179893fef96a9f084b595bd8a73f7",
+      "bytes": 6531,
+      "addedAt": "2026-12-01T10:46:59.683Z",
+      "share": false
+    },
+    {
+      "file": "v9-first-build-assembly.md",
+      "sha256": "c8f062afffc44a8f3c3bcfdaab3fc5447616a408549850228d9f63120eec0071",
+      "bytes": 5186,
+      "addedAt": "2026-12-01T08:27:47.807Z",
+      "share": false
+    },
+    {
+      "file": "v9-power-design.md",
+      "sha256": "406df53ed43d0fe8369a220e5d66f29920b42b0bcdf02525dc682af11a426f55",
+      "bytes": 4605,
+      "addedAt": "2026-12-01T08:22:56.876Z",
+      "share": false
+    },
+    {
+      "file": "versions/v1.zip",
+      "sha256": "ac35feaeb9ddd09ffd99da2a3873f081277517755106ec0d7dd7a7822006f2d1",
+      "bytes": 1254652,
+      "addedAt": "2026-12-01T04:43:27.669Z",
+      "share": false
+    },
+    {
+      "file": "versions/v10.zip",
+      "sha256": "2ea6140582fa7a1b275880b060edfef21f17aa023e9658b6295fe49ca3016f4a",
+      "bytes": 10816632,
+      "addedAt": "2026-12-01T09:47:56.835Z",
+      "share": false
+    },
+    {
+      "file": "versions/v11.zip",
+      "sha256": "10bbd809644992060829dabba6746cd184ce5846f1188e82fea9567877d47d31",
+      "bytes": 10821463,
+      "addedAt": "2026-12-01T10:48:56.604Z",
+      "share": false
+    },
+    {
+      "file": "versions/v2.zip",
+      "sha256": "e97d111669cd4956a2a7c181219a901b54dd64770b420be211b6bebe87a1e68d",
+      "bytes": 1255896,
+      "addedAt": "2026-12-01T04:47:42.145Z",
+      "share": false
+    },
+    {
+      "file": "versions/v3.zip",
+      "sha256": "13606d3c9c38499b89595be560c1fe7b6b8d2d811efaa09cbdd19c8db1c2482e",
+      "bytes": 1256004,
+      "addedAt": "2026-12-01T04:50:28.177Z",
+      "share": false
+    },
+    {
+      "file": "versions/v4.zip",
+      "sha256": "b2d695f6e10830bdc6378fa80b16b1fd41c43cdb372d92fa5180cc53203fa47e",
+      "bytes": 1256988,
+      "addedAt": "2026-12-01T05:01:19.801Z",
+      "share": false
+    },
+    {
+      "file": "versions/v5.zip",
+      "sha256": "90628e6bc13f3b8cab101aaa462a78ab0c2518953d2a8855e7f2bcbf89353bd6",
+      "bytes": 1257864,
+      "addedAt": "2026-12-01T05:23:56.724Z",
+      "share": false
+    },
+    {
+      "file": "versions/v6.zip",
+      "sha256": "cb886cdaf4b1446610d49732d576111f20c512cf2a4d9f1963e03db9e2578e87",
+      "bytes": 1260396,
+      "addedAt": "2026-12-01T05:45:54.793Z",
+      "share": false
+    },
+    {
+      "file": "versions/v7.zip",
+      "sha256": "df1bcc0f92090e21011470f385c1a1d2c4fca897193e01e8739d440c86624793",
+      "bytes": 1261771,
+      "addedAt": "2026-12-01T06:15:08.201Z",
+      "share": false
+    },
+    {
+      "file": "versions/v8.zip",
+      "sha256": "175917be904145d74e8fabd763093f365e3f9cc37e40d04de2b0345652025108",
+      "bytes": 1267608,
+      "addedAt": "2026-12-01T06:39:25.714Z",
+      "share": false
+    },
+    {
+      "file": "versions/v9.zip",
+      "sha256": "8ee615747820f6f23943832a48163ee93fc56cffddde90e1406207b71695f8e7",
+      "bytes": 4467648,
+      "addedAt": "2026-12-01T07:14:44.338Z",
+      "share": false
+    }
+  ]
+}

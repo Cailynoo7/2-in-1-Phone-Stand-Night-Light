@@ -1,0 +1,57 @@
+{
+  "version": 2,
+  "artifact_level": "product_kit",
+  "deliverable_intent": "printable_part",
+  "summary": "v11可充电公交站牌台灯，支持USB插线照明与电池照明，续航验收目标至少4小时；完成可打印装配结构和定制双板。",
+  "required_interfaces": [
+    {
+      "id": "lighting_wiring",
+      "kind": "internal_fit",
+      "description": "灯头LED板、底座供电板和隐藏线束装配空间",
+      "source": "user_requested",
+      "required": true
+    },
+    {
+      "id": "battery_power_path",
+      "kind": "internal_fit",
+      "description": "带保护单节锂电池、充电电源路径管理、5V灯板供电及底座实体灯开关的安装与检修，支持边充边用",
+      "source": "user_requested",
+      "required": true
+    }
+  ],
+  "external_references": [
+    {
+      "id": "reference_image",
+      "source": "user_requested",
+      "description": "用户提供的卡通站灯长椅图片",
+      "path": "product/references/uploads/20261127T142416385Z-1-3d.png"
+    }
+  ],
+  "assembly_story": {
+    "installation": "供电板从前上方倾斜放入，按已验证路径反向就位；安装电池托架、绝缘软垫、前侧搭接绑带与贴面NTC；布线后合上台面和可拔开关帽。",
+    "maintenance": "先断电、拆上盖、拔插头并拆M2螺丝；向前-Y移2.5mm，绕世界X轴(0,38.5,7.4)将前端上抬25°，整体抬1mm，向前移6mm，上提25mm；安装反向。",
+    "user_access": [
+      "底座背面USB-C",
+      "台面后部独立滑动灯开关"
+    ]
+  },
+  "cad": {
+    "requirement": "required",
+    "designs": [
+      {
+        "role": "lamp",
+        "design_id": "lamp",
+        "description": "v11主体及灯罩缩小10%充电版卡通站灯，保留原实物板件和标准Type-C接口",
+        "delivery_target": "printable_part",
+        "interface_ids": [
+          "lighting_wiring",
+          "battery_power_path"
+        ],
+        "reference_ids": [
+          "reference_image"
+        ]
+      }
+    ]
+  },
+  "open_questions": []
+}

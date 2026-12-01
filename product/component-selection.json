@@ -1,0 +1,847 @@
+{
+  "selected_components": [
+    {
+      "id": "warm_led",
+      "role": "warm_led",
+      "name": "GL2835UNW01",
+      "description": "2835 白灯 暖白 0.2w 铜支架 缺口负 负极朝孔",
+      "designators": [
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6"
+      ],
+      "quantity": 6,
+      "supplier": "LCSC",
+      "manufacturer": "Guiguang light(桂光光电)",
+      "part_number": "GL2835UNW01",
+      "mpn": "GL2835UNW01",
+      "lcsc_code": "C51933334",
+      "jlc_smt_library": "extended",
+      "package": "SMD2835",
+      "footprint": "jlcpcb:C51933334",
+      "stock": 3126,
+      "source": "research",
+      "selection_reason": "3000–3200K；每颗串100Ω独立限流，额定60mA，设计约16–23mA。",
+      "assembly": {
+        "method": "manual",
+        "population": "mounted",
+        "side": "top"
+      },
+      "product_url": "https://item.szlcsc.com/54646030.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/b56513b849b578c10cf1c5cb2bcabbfe.pdf?productCode=C51933334",
+      "part_identity": "aa2989ff560cd7b5",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20251202_Guiguang-light-GL2835UNW01_C51933334_front.jpg"
+    },
+    {
+      "id": "usb_c",
+      "role": "usb_c",
+      "name": "USB4135-GF-A",
+      "description": "Type-C 母 卧贴",
+      "designators": [
+        "J1"
+      ],
+      "quantity": 1,
+      "supplier": "LCSC",
+      "manufacturer": "GCT",
+      "part_number": "USB4135-GF-A",
+      "mpn": "USB4135-GF-A",
+      "lcsc_code": "C5438410",
+      "jlc_smt_library": "extended",
+      "package": "SMD",
+      "footprint": "kicad:Connector_USB/USB_C_Receptacle_GCT_USB4135-GF-A_6P_TopMnt_Horizontal",
+      "stock": 9026,
+      "source": "research",
+      "selection_reason": "GCT USB4135-GF-A，采用准确型号的KiCad标准焊盘及配套STEP；外壳正常伸出板缘，全部焊盘留在板内，接口前沿距底座外壁约0.3mm，使用标准Type-C圆角孔。",
+      "assembly": {
+        "method": "manual",
+        "population": "mounted",
+        "side": "top"
+      },
+      "product_url": "https://item.szlcsc.com/6314253.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/b6333dca96c60259a67bd5613bc7bad7.pdf?productCode=C5438410",
+      "part_identity": "a23d3ba56c1b799d",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20240702_Global-Connector-Technology-USB4135-GF-A_C5438410_front.jpg"
+    },
+    {
+      "id": "wire_connector",
+      "role": "wire_connector",
+      "name": "B2B-PH-K-S(LF)(SN)",
+      "description": "Connector Header 2 position 2mm Pitch 2A Through Hole -25°C~+85°C",
+      "designators": [
+        "J3"
+      ],
+      "quantity": 1,
+      "supplier": "LCSC",
+      "manufacturer": "JST",
+      "part_number": "B2B-PH-K-S(LF)(SN)",
+      "mpn": "B2B-PH-K-S(LF)(SN)",
+      "lcsc_code": "C131337",
+      "jlc_smt_library": "extended",
+      "package": "Through Hole,P=2mm",
+      "footprint": "jlcpcb:C131337",
+      "stock": 9599,
+      "source": "research",
+      "selection_reason": "JST PH 2mm两针直插防呆线束，1脚5V、2脚GND；与预压接双端线配合。",
+      "assembly": {
+        "method": "through_hole",
+        "population": "mounted",
+        "side": "top"
+      },
+      "product_url": "https://item.szlcsc.com/142630.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/6324c8615b21464c92f0a46fe6f6545c.pdf?productCode=C131337",
+      "part_identity": "5c1acea01f6d59aa",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20230102_JST-B2B-PH-K-S-LF-SN_C131337_front.jpg"
+    },
+    {
+      "id": "cc_resistor",
+      "role": "cc_resistor",
+      "name": "0603WAF5101T5E",
+      "description": "5.1kΩ ±1% 100mW 0603 Thick Film Resistor",
+      "designators": [
+        "R1",
+        "R2"
+      ],
+      "quantity": 2,
+      "supplier": "LCSC",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "part_number": "0603WAF5101T5E",
+      "mpn": "0603WAF5101T5E",
+      "lcsc_code": "C23186",
+      "jlc_smt_library": "basic",
+      "package": "0603",
+      "footprint": "jlcpcb:C23186",
+      "stock": 119772,
+      "source": "research",
+      "selection_reason": "5.1kΩ 1% 0603，CC1和CC2独立下拉。",
+      "assembly": {
+        "method": "manual",
+        "population": "mounted",
+        "side": "top"
+      },
+      "product_url": "https://item.szlcsc.com/23913.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C23186",
+      "part_identity": "913b658e56179760",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20221229_UNI-ROYAL-Uniroyal-Elec-0603WAF5101T5E_C23186_front.jpg"
+    },
+    {
+      "id": "led_resistor",
+      "role": "led_resistor",
+      "name": "0805W8F1000T5E",
+      "description": "100Ω ±1% 125mW 0805 Thick Film Resistor",
+      "designators": [
+        "R11",
+        "R12",
+        "R13",
+        "R14",
+        "R15",
+        "R16"
+      ],
+      "quantity": 6,
+      "supplier": "LCSC",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "part_number": "0805W8F1000T5E",
+      "mpn": "0805W8F1000T5E",
+      "lcsc_code": "C17408",
+      "jlc_smt_library": "basic",
+      "package": "0805",
+      "footprint": "jlcpcb:C17408",
+      "stock": 32945,
+      "source": "research",
+      "selection_reason": "100Ω 1% 0805，每颗LED独立限流，5.25V/3.0V时约22.7mA、51mW，低于125mW额定。",
+      "assembly": {
+        "method": "manual",
+        "population": "mounted",
+        "side": "top"
+      },
+      "product_url": "https://item.szlcsc.com/18096.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C17408",
+      "part_identity": "4c6f555351a23561",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20221229_UNI-ROYAL-Uniroyal-Elec-0805W8F1000T5E_C17408_front.jpg"
+    },
+    {
+      "id": "decoupling",
+      "role": "decoupling",
+      "name": "CC0805KRX7R9BB104",
+      "description": "100nF ±10% 50V Ceramic Capacitor X7R 0805",
+      "designators": [
+        "C1",
+        "C8"
+      ],
+      "quantity": 2,
+      "supplier": "LCSC",
+      "manufacturer": "YAGEO(国巨)",
+      "part_number": "CC0805KRX7R9BB104",
+      "mpn": "CC0805KRX7R9BB104",
+      "lcsc_code": "C49678",
+      "jlc_smt_library": "basic",
+      "package": "0805",
+      "footprint": "jlcpcb:C49678",
+      "stock": 258058,
+      "source": "research",
+      "selection_reason": "USB input and local comparator supply 100nF bypass.",
+      "assembly": {
+        "method": "manual",
+        "population": "mounted",
+        "side": "top"
+      },
+      "product_url": "https://item.szlcsc.com/50686.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/23ccee80ee542e7cf156a772bb589942.pdf?productCode=C49678",
+      "part_identity": "0138d4a2b877f36c",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20221230_YAGEO-CC0805KRX7R9BB104_C49678_front.jpg"
+    },
+    {
+      "id": "rechargeable_battery",
+      "role": "rechargeable_battery",
+      "name": "FLY.553759.1500",
+      "quantity": 1,
+      "supplier": "LCSC",
+      "manufacturer": "FLYOUNG(远阳)",
+      "part_number": "FLY.553759.1500",
+      "mpn": "FLY.553759.1500",
+      "lcsc_code": "C18723472",
+      "stock": 15,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/19916593.html",
+      "datasheet_url": "https://atta.szlcsc.com/upload/public/pdf/source/20231019/4140540BC2641115AF342718D51CF060.pdf",
+      "assembly": {
+        "method": "not_assembled",
+        "population": "not_mounted"
+      },
+      "part_identity": "3663d1e4df19a266",
+      "image_url": "https://alimg.szlcsc.com/upload/public/product/middle/20231103/FA331F4C440C4A784A32B00DD8DD7F2B.jpg",
+      "selection_reason": "Protected complete pack 61.5(+/-1)x37(+/-1)x5.5(+/-0.3)mm; 1500mAh nominal, 1490mAh minimum. Conservative runtime 4.37h at 0.75W; verify >=4h on first build. Charge only within qualified room-temperature window. 配合外部NTC窗口，较大充电电流仅在约20–40℃室温下允许。"
+    },
+    {
+      "id": "charger_power_path",
+      "role": "charger_power_path",
+      "name": "BQ24074RGTR",
+      "quantity": 1,
+      "supplier": "LCSC",
+      "manufacturer": "TI(德州仪器)",
+      "part_number": "BQ24074RGTR",
+      "mpn": "BQ24074RGTR",
+      "lcsc_code": "C54313",
+      "stock": 538,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/55331.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/e5a19d47a6734993951051890f7e65b7.pdf?productCode=C54313",
+      "assembly": {
+        "method": "manual",
+        "population": "mounted",
+        "side": "top"
+      },
+      "designators": [
+        "U1"
+      ],
+      "package": "QFN-16-EP(3x3)",
+      "footprint": "jlcpcb:C54313",
+      "jlc_smt_library": "extended",
+      "part_identity": "7179a0c95755dafe",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20221230_Texas-Instruments-BQ24074RGTR_C54313_front.jpg",
+      "selection_reason": "BQ24074电源路径；USB500模式，OUT4.4V；2.49k设定约357mA，温控约20–40℃，独立终止与定时。Extended专用电源路径器件，专业回流代焊。"
+    },
+    {
+      "id": "boost_5v",
+      "role": "boost_5v",
+      "name": "TPS61023DRLR",
+      "quantity": 1,
+      "supplier": "LCSC",
+      "manufacturer": "TI(德州仪器)",
+      "part_number": "TPS61023DRLR",
+      "mpn": "TPS61023DRLR",
+      "lcsc_code": "C919459",
+      "stock": 1419,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/997354.html",
+      "datasheet_url": "https://www.ti.com.cn/cn/lit/ds/symlink/tps61023.pdf?ts=1728812468331&ref_url=https%253A%252F%252Fwww.ti.com.cn%252Fproduct%252Fcn%252FTPS61023",
+      "assembly": {
+        "method": "manual",
+        "population": "mounted",
+        "side": "top"
+      },
+      "designators": [
+        "U2"
+      ],
+      "package": "SOT-563",
+      "footprint": "jlcpcb:C919459",
+      "jlc_smt_library": "extended",
+      "part_identity": "470476dd5428b4c6",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20230130_Texas-Instruments-TPS61023DRLR_C919459_front.jpg",
+      "selection_reason": " Exact functional part selected from Extended library; professional prototype reflow for fine pitch ICs, THT connectors and switch fitted afterwards."
+    },
+    {
+      "id": "lamp_switch",
+      "role": "lamp_switch",
+      "name": "SS-12D00-G3",
+      "quantity": 1,
+      "supplier": "LCSC",
+      "manufacturer": "SOFNG(硕方)",
+      "part_number": "SS-12D00-G3",
+      "mpn": "SS-12D00-G3",
+      "lcsc_code": "C22355741",
+      "stock": 20252,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/23787622.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/7357551f1ab94cd5763cc9d7033faef8.pdf?productCode=C22355741",
+      "assembly": {
+        "method": "through_hole",
+        "population": "mounted",
+        "side": "top"
+      },
+      "designators": [
+        "SW1"
+      ],
+      "package": "Through Hole-3P,8.8x3.9mm",
+      "footprint": "jlcpcb:C22355741",
+      "jlc_smt_library": "extended",
+      "part_identity": "4e1f24771b666d1e",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20240831_SOFNG-SS-12D00-G3_C22355741_front.jpg",
+      "selection_reason": " Exact functional part selected from Extended library; professional prototype reflow for fine pitch ICs, THT connectors and switch fitted afterwards."
+    },
+    {
+      "id": "battery_temp_connector",
+      "role": "battery_temp_connector",
+      "name": "S3B-PH-K-S(LF)(SN)",
+      "part_number": "S3B-PH-K-S(LF)(SN)",
+      "mpn": "S3B-PH-K-S(LF)(SN)",
+      "manufacturer": "JST",
+      "supplier": "LCSC",
+      "lcsc_code": "C157929",
+      "description": "Connector Header 3 position 2mm Pitch 2A Right Angle -25°C~+85°C",
+      "package": "Through Hole,Right Angle,P=2mm",
+      "footprint": "jlcpcb:C157929",
+      "jlc_smt_library": "extended",
+      "stock": 9095,
+      "quantity": 1,
+      "designators": [
+        "J4"
+      ],
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/169277.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/6c6fce4367275d84ec6a99bf09f1250f.pdf?productCode=C157929",
+      "selection_reason": "低型侧向PH3弯插，电池/地/NTC三线，朝侧面接线以保留合盖间隙；准确JST型号，直插后焊。",
+      "assembly": {
+        "method": "through_hole",
+        "population": "mounted",
+        "side": "top"
+      },
+      "part_identity": "b7827eb10b91b6d0"
+    },
+    {
+      "id": "temp_comparator",
+      "role": "temp_comparator",
+      "name": "TLV7042DGKR",
+      "description": "小尺寸、毫微功耗、低电压比较器",
+      "quantity": 1,
+      "supplier": "LCSC",
+      "manufacturer": "TI(德州仪器)",
+      "part_number": "TLV7042DGKR",
+      "mpn": "TLV7042DGKR",
+      "lcsc_code": "C2760466",
+      "package": "VSSOP-8",
+      "jlc_smt_library": "extended",
+      "stock": 392,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/2881340.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/fd7b92be3fa88cc991f575a7824e1dfb.pdf?productCode=C2760466",
+      "selection_reason": "Dual open-drain window comparator; external battery NTC charge interlock, nominal 20 to 40 C.",
+      "assembly": {
+        "method": "manual",
+        "population": "mounted",
+        "side": "top"
+      },
+      "designators": [
+        "U3"
+      ],
+      "footprint": "jlcpcb:C2760466",
+      "part_identity": "a65a2473991dd83e"
+    },
+    {
+      "id": "charge_enable_fet",
+      "role": "charge_enable_fet",
+      "name": "2N7002,215",
+      "description": "N-Channel 60V 300mA 830mW Surface Mount SOT-23",
+      "quantity": 1,
+      "supplier": "LCSC",
+      "manufacturer": "Nexperia(安世)",
+      "part_number": "2N7002,215",
+      "mpn": "2N7002,215",
+      "lcsc_code": "C65189",
+      "package": "SOT-23",
+      "jlc_smt_library": "extended",
+      "stock": 7900,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/66260.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/5799b048ec886fff0aa915589422b872.pdf?productCode=C65189",
+      "selection_reason": "Normally disabled charge gate: either comparator fault discharges gate and disables charging.",
+      "assembly": {
+        "method": "manual",
+        "population": "mounted",
+        "side": "top"
+      },
+      "designators": [
+        "Q1"
+      ],
+      "footprint": "jlcpcb:C65189",
+      "part_identity": "499703f631b95653"
+    },
+    {
+      "id": "boost_inductor",
+      "role": "boost_inductor",
+      "name": "VLS6045EX-1R0N",
+      "description": "1uH ±30% 12A",
+      "quantity": 1,
+      "supplier": "LCSC",
+      "manufacturer": "TDK",
+      "part_number": "VLS6045EX-1R0N",
+      "mpn": "VLS6045EX-1R0N",
+      "lcsc_code": "C404500",
+      "package": "SMD,6x6mm",
+      "jlc_smt_library": "extended",
+      "stock": 1454,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/392027.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/a256e417242218601e919cb125a60f5a.pdf?productCode=C404500",
+      "selection_reason": "1uH shielded inductor; 12A saturation, 6A temperature rating; 6x6x4.5mm.",
+      "assembly": {
+        "method": "manual",
+        "population": "mounted",
+        "side": "top"
+      },
+      "designators": [
+        "L1"
+      ],
+      "footprint": "jlcpcb:C404500",
+      "part_identity": "58a168da1f30c96a"
+    },
+    {
+      "id": "bulk_10uf",
+      "role": "bulk_10uf",
+      "name": "CL21A106KPFNNNE",
+      "description": "10uF ±10% 10V Ceramic Capacitor X5R 0805",
+      "quantity": 4,
+      "supplier": "LCSC",
+      "manufacturer": "SAMSUNG(三星)",
+      "part_number": "CL21A106KPFNNNE",
+      "mpn": "CL21A106KPFNNNE",
+      "lcsc_code": "C17024",
+      "package": "0805",
+      "jlc_smt_library": "extended",
+      "stock": 10257,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/17708.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C17024",
+      "selection_reason": "10uF 10V X5R; IN, BAT, SYS and local boost input bypass.",
+      "assembly": {
+        "method": "manual",
+        "population": "mounted",
+        "side": "top"
+      },
+      "designators": [
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "footprint": "jlcpcb:C17024",
+      "part_identity": "3b883b3197843496"
+    },
+    {
+      "id": "boost_output_cap",
+      "role": "boost_output_cap",
+      "name": "CL21A226MPQNNNE",
+      "description": "22uF ±20% 10V Ceramic Capacitor X5R 0805",
+      "quantity": 2,
+      "supplier": "LCSC",
+      "manufacturer": "SAMSUNG(三星)",
+      "part_number": "CL21A226MPQNNNE",
+      "mpn": "CL21A226MPQNNNE",
+      "lcsc_code": "C29277",
+      "package": "0805",
+      "jlc_smt_library": "extended",
+      "stock": 18103,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/30029.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/02336ea48ea44ca18c72517dd3cb7b47.pdf?productCode=C29277",
+      "selection_reason": "Two 22uF 10V X5R in parallel; effective output capacitance must exceed TI 4uF minimum after bias derating.",
+      "assembly": {
+        "method": "manual",
+        "population": "mounted",
+        "side": "top"
+      },
+      "designators": [
+        "C6",
+        "C7"
+      ],
+      "footprint": "jlcpcb:C29277",
+      "part_identity": "1840c31216b03ce4"
+    },
+    {
+      "id": "res_10k",
+      "role": "res_10k",
+      "name": "FRC0603F1002TS",
+      "description": "10kΩ ±1% 100mW 0603 Thick Film Resistor",
+      "quantity": 3,
+      "supplier": "LCSC",
+      "manufacturer": "FOJAN(富捷)",
+      "part_number": "FRC0603F1002TS",
+      "mpn": "FRC0603F1002TS",
+      "lcsc_code": "C2906982",
+      "package": "0603",
+      "jlc_smt_library": "extended",
+      "stock": 111580,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/3180495.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/10b101aabc31b8d52f24ab595abb1b9f.pdf?productCode=C2906982",
+      "selection_reason": "10k 1%; charger TS fixed bias per TI pin table, external NTC divider, and CE pull-up. Basic C25804 unavailable at lookup.",
+      "assembly": {
+        "method": "manual",
+        "population": "mounted",
+        "side": "top"
+      },
+      "designators": [
+        "R3",
+        "R7",
+        "R8"
+      ],
+      "footprint": "jlcpcb:C2906982",
+      "part_identity": "6f27e6b68626747b"
+    },
+    {
+      "id": "res_100k",
+      "role": "res_100k",
+      "name": "0603WAF1003T5E",
+      "description": "100kΩ ±1% 100mW 0603 Thick Film Resistor",
+      "quantity": 4,
+      "supplier": "LCSC",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "part_number": "0603WAF1003T5E",
+      "mpn": "0603WAF1003T5E",
+      "lcsc_code": "C25803",
+      "package": "0603",
+      "jlc_smt_library": "basic",
+      "stock": 37619,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/26546.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25803",
+      "selection_reason": "100k 1%; temperature threshold top resistors, fail-safe gate pull-up, boost feedback bottom.",
+      "assembly": {
+        "method": "manual",
+        "population": "mounted",
+        "side": "top"
+      },
+      "designators": [
+        "R9",
+        "R10",
+        "R12",
+        "R14"
+      ],
+      "footprint": "jlcpcb:C25803",
+      "part_identity": "14b2d76ef981c976"
+    },
+    {
+      "id": "res_120k",
+      "role": "res_120k",
+      "name": "0603WAF1203T5E",
+      "description": "120kΩ ±1% 100mW 0603 Thick Film Resistor",
+      "quantity": 1,
+      "supplier": "LCSC",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "part_number": "0603WAF1203T5E",
+      "mpn": "0603WAF1203T5E",
+      "lcsc_code": "C25808",
+      "package": "0603",
+      "jlc_smt_library": "basic",
+      "stock": 3604,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/26551.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25808",
+      "selection_reason": "120k 1%; low-temperature threshold bottom resistor.",
+      "assembly": {
+        "method": "manual",
+        "population": "mounted",
+        "side": "top"
+      },
+      "designators": [
+        "R11"
+      ],
+      "footprint": "jlcpcb:C25808",
+      "part_identity": "7f1382e89e2744f2"
+    },
+    {
+      "id": "res_59k",
+      "role": "res_59k",
+      "name": "0603WAF5902T5E",
+      "description": "59kΩ ±1% 100mW 0603 Thick Film Resistor",
+      "quantity": 1,
+      "supplier": "LCSC",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "part_number": "0603WAF5902T5E",
+      "mpn": "0603WAF5902T5E",
+      "lcsc_code": "C23085",
+      "package": "0603",
+      "jlc_smt_library": "extended",
+      "stock": 1638,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/23812.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C23085",
+      "selection_reason": "59k 1%; high-temperature threshold bottom resistor; exact ratio requires E96 Extended part.",
+      "assembly": {
+        "method": "manual",
+        "population": "mounted",
+        "side": "top"
+      },
+      "designators": [
+        "R13"
+      ],
+      "footprint": "jlcpcb:C23085",
+      "part_identity": "4154dd6e6fa63813"
+    },
+    {
+      "id": "charge_iset",
+      "role": "charge_iset",
+      "name": "0603WAF2491T5E",
+      "description": "2.49kΩ ±1% 100mW 0603 Thick Film Resistor",
+      "quantity": 1,
+      "supplier": "LCSC",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "part_number": "0603WAF2491T5E",
+      "mpn": "0603WAF2491T5E",
+      "lcsc_code": "C22908",
+      "package": "0603",
+      "jlc_smt_library": "extended",
+      "stock": 6927,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/23635.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C22908",
+      "selection_reason": "2.49k 1%; BQ24074 charge current 357mA typical, 395.6mA worst case. Charging limited to room temperature by external comparator.",
+      "assembly": {
+        "method": "manual",
+        "population": "mounted",
+        "side": "top"
+      },
+      "designators": [
+        "R4"
+      ],
+      "footprint": "jlcpcb:C22908",
+      "part_identity": "bc5e1973f3ade34e"
+    },
+    {
+      "id": "charge_iterm",
+      "role": "charge_iterm",
+      "name": "0603WAF1871T5E",
+      "description": "1.87kΩ ±1% 100mW 0603 Thick Film Resistor",
+      "quantity": 1,
+      "supplier": "LCSC",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "part_number": "0603WAF1871T5E",
+      "mpn": "0603WAF1871T5E",
+      "lcsc_code": "C22850",
+      "package": "0603",
+      "jlc_smt_library": "extended",
+      "stock": 144,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/23577.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C22850",
+      "selection_reason": "1.87k 1%; termination 22.5mA typical, below 29mA worst case; exact E96 Extended part.",
+      "assembly": {
+        "method": "manual",
+        "population": "mounted",
+        "side": "top"
+      },
+      "designators": [
+        "R5"
+      ],
+      "footprint": "jlcpcb:C22850",
+      "part_identity": "4fd9b828e2c34980"
+    },
+    {
+      "id": "charge_timer",
+      "role": "charge_timer",
+      "name": "FRC0603F6812TS",
+      "description": "68.1kΩ ±1% 100mW 0603 Thick Film Resistor",
+      "quantity": 1,
+      "supplier": "LCSC",
+      "manufacturer": "FOJAN(富捷)",
+      "part_number": "FRC0603F6812TS",
+      "mpn": "FRC0603F6812TS",
+      "lcsc_code": "C2933251",
+      "package": "0603",
+      "jlc_smt_library": "extended",
+      "stock": 6701,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/3279353.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/10b101aabc31b8d52f24ab595abb1b9f.pdf?productCode=C2933251",
+      "selection_reason": "68.1k 1%; safety timer 9.08h typical, 6.74h minimum; within 18 to 72k specified range. Extended exact E96 value.",
+      "assembly": {
+        "method": "manual",
+        "population": "mounted",
+        "side": "top"
+      },
+      "designators": [
+        "R6"
+      ],
+      "footprint": "jlcpcb:C2933251",
+      "part_identity": "e7cbf78df7f4d0da"
+    },
+    {
+      "id": "charge_ilim",
+      "role": "charge_ilim",
+      "name": "0603WAF3321T5E",
+      "description": "3.32kΩ ±1% 100mW 0603 Thick Film Resistor",
+      "quantity": 1,
+      "supplier": "LCSC",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "part_number": "0603WAF3321T5E",
+      "mpn": "0603WAF3321T5E",
+      "lcsc_code": "C22995",
+      "package": "0603",
+      "jlc_smt_library": "extended",
+      "stock": 25,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/23722.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C22995",
+      "selection_reason": "3.32k 1%; required ILIM connection; normal operation hard-strapped USB500, maximum 500mA input.",
+      "assembly": {
+        "method": "manual",
+        "population": "mounted",
+        "side": "top"
+      },
+      "designators": [
+        "R15"
+      ],
+      "footprint": "jlcpcb:C22995",
+      "part_identity": "7b13bea26e1b50d0"
+    },
+    {
+      "id": "boost_feedback_top",
+      "role": "boost_feedback_top",
+      "name": "FRC0603F7323TS",
+      "description": "732kΩ ±1% 100mW 0603 Thick Film Resistor",
+      "quantity": 1,
+      "supplier": "LCSC",
+      "manufacturer": "FOJAN(富捷)",
+      "part_number": "FRC0603F7323TS",
+      "mpn": "FRC0603F7323TS",
+      "lcsc_code": "C5159703",
+      "package": "0603",
+      "jlc_smt_library": "extended",
+      "stock": 555,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/5803280.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/10b101aabc31b8d52f24ab595abb1b9f.pdf?productCode=C5159703",
+      "selection_reason": "732k 1%; 4.992V nominal with 100k bottom resistor; Extended exact E96 value.",
+      "assembly": {
+        "method": "manual",
+        "population": "mounted",
+        "side": "top"
+      },
+      "designators": [
+        "R16"
+      ],
+      "footprint": "jlcpcb:C5159703",
+      "part_identity": "ce8b0596d465cd3c"
+    },
+    {
+      "id": "battery_ntc",
+      "role": "battery_ntc",
+      "name": "MF52D 103F3435-100",
+      "description": "NTC Thermistor 10kΩ",
+      "quantity": 1,
+      "supplier": "LCSC",
+      "manufacturer": "时恒",
+      "part_number": "MF52D 103F3435-100",
+      "mpn": "MF52D 103F3435-100",
+      "lcsc_code": "C394023",
+      "package": "-",
+      "jlc_smt_library": "extended",
+      "stock": 12555,
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/372742.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/82ea799f177b8342022ee6baa5ce253b.pdf?productCode=C394023",
+      "selection_reason": "MF52D 103F3435-100, 10k 1% B3435 1%, 100mm leads; insulated bead taped to protected battery face, not the PCB.",
+      "assembly": {
+        "method": "not_assembled",
+        "population": "not_mounted"
+      },
+      "part_identity": "02e9e5e6b4173a0c"
+    },
+    {
+      "id": "power_led_connector",
+      "role": "power_led_connector",
+      "name": "S2B-PH-K-S(LF)(SN)",
+      "part_number": "S2B-PH-K-S(LF)(SN)",
+      "mpn": "S2B-PH-K-S(LF)(SN)",
+      "manufacturer": "JST",
+      "supplier": "LCSC",
+      "lcsc_code": "C173752",
+      "description": "Connector Header 2 position 2mm Pitch 2A Right Angle -25°C~+85°C",
+      "package": "Through Hole,Right Angle,P=2mm",
+      "footprint": "jlcpcb:C173752",
+      "jlc_smt_library": "extended",
+      "stock": 6406,
+      "quantity": 1,
+      "designators": [
+        "J2"
+      ],
+      "source": "research",
+      "product_url": "https://item.szlcsc.com/185142.html",
+      "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/6c6fce4367275d84ec6a99bf09f1250f.pdf?productCode=C173752",
+      "selection_reason": "低型侧向PH2弯插，保持原PHR-2灯线兼容，避免缩小底座内竖插插头和导线顶住台面；准确JST型号，直插后焊。",
+      "assembly": {
+        "method": "through_hole",
+        "population": "mounted",
+        "side": "top"
+      },
+      "part_identity": "d78c2ae39d50e247"
+    }
+  ],
+  "alternatives": [
+    {
+      "role": "charger_power_path",
+      "candidate": "BQ24074RGTT / C2861252",
+      "status": "Candidate only; not yet individually verified"
+    },
+    {
+      "role": "boost_5v",
+      "candidate": "TPS61023DRLT / C1852149",
+      "status": "Candidate only; not yet individually verified"
+    }
+  ],
+  "supply_risks": [
+    "Battery has tinned leads, not a factory PH plug. An insulated connector/NTC harness must be specified.",
+    "Charger and boost ICs are Extended parts and need professional reflow.",
+    "Battery charging range is 0-45C; default charger NTC range 0-50C must be adjusted."
+  ],
+  "unresolved_items": [],
+  "bom_ready": false,
+  "research_candidates": [
+    {
+      "lcsc_code": "C394023",
+      "role": "wired_battery_NTC",
+      "evidence": "references/suppliers/c394023/part.json",
+      "status": "detailed lookup complete, R-T and implementation pending"
+    },
+    {
+      "lcsc_code": "C404500",
+      "role": "boost_inductor",
+      "evidence": "references/suppliers/c404500/part.json",
+      "status": "detailed lookup complete, outline and peak-current review pending"
+    },
+    {
+      "lcsc_code": "C17024",
+      "role": "input_and_system_capacitors",
+      "evidence": "references/suppliers/c17024/part.json",
+      "status": "DC bias verification pending"
+    },
+    {
+      "lcsc_code": "C29277",
+      "role": "boost_output_capacitors",
+      "evidence": "references/suppliers/c29277/part.json",
+      "status": "DC bias verification pending"
+    }
+  ]
+}

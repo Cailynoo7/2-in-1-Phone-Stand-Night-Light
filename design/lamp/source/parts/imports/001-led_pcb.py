@@ -1,0 +1,1 @@
+publish("led_pcb", asset("design/lamp/source/assets/a678b3de30988ea5382f32c1904bce08b06d1f0a356320bbc903b081bf50deb0.step"), "led_pcb")

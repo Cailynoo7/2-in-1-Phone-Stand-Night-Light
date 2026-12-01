@@ -1,0 +1,1 @@
+A charming 2-in-1 desk lamp and phone stand inspired by a miniature bus stop. A curved streetlight casts a warm glow over a park bench that doubles as a phone rest. Soft pastel colors, rounded details, and a capsule-shaped base bring a playful touch to your desk or bedside table. USB-C rechargeable, with cordless lighting and the convenience of use while charging.

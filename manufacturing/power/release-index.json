@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "releases": [
+    {
+      "releaseId": "7f11cb07ce1e3e4be4652663eb43f49d0f74ef2627c659be6e70ee49dd6fb70f",
+      "designId": "power",
+      "buildId": "32590369ddfe37b449380e555ffe794b3045fe2c4b89b80e073be8700f42313a",
+      "candidateId": "d80d150b12ebe43a458127c97d77218bcea7f0c7785fe2a4391413e2c0e9827e",
+      "approvedAt": "2026-12-01T09:45:40.195Z"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "current": "v11",
+  "policy": "每次完成一项用户请求的产品更新递增一次整数版本号；同一次请求的修复迭代不重复递增。",
+  "source": "user",
+  "versions": [
+    {
+      "version": "v1",
+      "cad_design": "lamp",
+      "cad_revision": "d9e2d8546aabc9f81b3dae8f3f8ff629425da705d93a6d69de8d7ddeffbd75d1",
+      "description": "用户命名的当前基准版本，座面已加深、连续样条拱腿。",
+      "snapshot": "product/references/versions/v1.zip"
+    },
+    {
+      "version": "v2",
+      "cad_design": "lamp",
+      "cad_revision": "b14a941da3bba8c531ebf345428c029ba77692349b30b46d579681467e618848",
+      "description": "重建连续圆角拱腿，四个椭圆脚垫及腿根圆滑过渡；保持座面深度、靠背和两块板不变。",
+      "snapshot": "product/references/versions/v2.zip"
+    },
+    {
+      "version": "v3",
+      "cad_design": "lamp",
+      "cad_revision": "e86e3c87ac311a83ebb8f7bf0e41d282adf298f91c6d441b5fa835e8866ec02f",
+      "description": "用户要求椅腿保持完整圆柱截面：直径10mm圆形扫掠，相切半圆弯，无侧面削平；下横撑宽12mm完整融合。",
+      "snapshot": "product/references/versions/v3.zip"
+    },
+    {
+      "version": "v4",
+      "cad_design": "lamp",
+      "cad_revision": "dc60a5a76210db0a09117926f6f91a0c0ebfe563660a26e6b73e78f6b0238e46",
+      "description": "四个椅脚增加直径4mm、外伸4mm圆柱定位销，台面增加4.4mm盲孔及加强座；更新装配说明。",
+      "snapshot": "product/references/versions/v4.zip"
+    },
+    {
+      "version": "v5",
+      "cad_design": "lamp",
+      "cad_revision": "b68803b51bac83c2a14f6152516d01c737b993e7f59d29e86d8f53ec8c8a9501",
+      "description": "灯柱底部增加外径10mm、长4mm空心定位段，保留5mm走线中孔；台面增加10.4mm贯通插孔和环形加强座。",
+      "snapshot": "product/references/versions/v5.zip"
+    },
+    {
+      "version": "v6",
+      "cad_design": "lamp",
+      "cad_revision": "86cc6f8b5c93b20dc8254c937a4e453567aba3c339f7ed66a5ebb64bce533228",
+      "description": "上下灯罩采用42mm×2.2mm粗牙螺纹，上灯罩与灯杆采用12mm×1.8mm粗牙螺纹，增加止挡，保留5mm线道；旋出路径和干涉检查通过。",
+      "snapshot": "product/references/versions/v6.zip"
+    },
+    {
+      "version": "v7",
+      "cad_design": "lamp",
+      "cad_revision": "27f4d554934e4fe36ebfc958eb4e0635fde6f6ef4d493135995517a614181384",
+      "description": "站牌浅鞍座改为双道240度PETG弹性C卡环，适配10mm灯杆，内径9.9mm，口端圆角；材料与装配说明同步更新。",
+      "snapshot": "product/references/versions/v7.zip"
+    },
+    {
+      "version": "v8",
+      "cad_design": "lamp",
+      "cad_revision": "27f4d554934e4fe36ebfc958eb4e0635fde6f6ef4d493135995517a614181384",
+      "description": "仅新增两板焊接评估与首样组装说明，沿用v7几何及原PCB制造版本；推荐代焊回流、PH后手焊、裸板限流测试再装壳。",
+      "snapshot": "product/references/versions/v8.zip"
+    },
+    {
+      "version": "v9",
+      "cad_design": "lamp",
+      "cad_revision": "b24278262f6bece5e063ab7d77b3c47aebecac31b76e785f1da4e2a24f970d3f",
+      "description": "充电结构阶段基线：1500mAh电池托架、温度探头、可拔开关帽和连续后缘；供电板与接口调整随用户要求的v10缩小版继续验证。",
+      "snapshot": "product/references/versions/v9.zip"
+    },
+    {
+      "version": "v10",
+      "cad_design": "lamp",
+      "cad_revision": "ff720007ed01e7f4acfd5bfde461c4bfa21c2b213e85e486588d5a2bc82ed92a",
+      "power_pcb_release": "7f11cb07ce1e3e4be4652663eb43f49d0f74ef2627c659be6e70ee49dd6fb70f",
+      "led_pcb_release": "a042f20452df00fa560c8f818a57d8a40cb9433a1ab42d697a227b9840502ca0",
+      "description": "整体外观缩小10%至198×90×252mm；上下灯罩、实物板件、电池与标准接口保持尺寸。标准9.4×3.7mm圆角Type-C孔，真实USB模型校准板位及固定柱，插口距后壁0.3mm；充电供电板发布、电池安装与线束/检修路径完成。≥4小时仍为首样实测目标。",
+      "snapshot": "product/references/versions/v10.zip"
+    },
+    {
+      "version": "v11",
+      "cad_design": "lamp",
+      "cad_revision": "17a033897b6763b90fe67b1f18b43a3ddc569e06937deafbbcd0f5686108e0b8",
+      "power_pcb_release": "7f11cb07ce1e3e4be4652663eb43f49d0f74ef2627c659be6e70ee49dd6fb70f",
+      "led_pcb_release": "a042f20452df00fa560c8f818a57d8a40cb9433a1ab42d697a227b9840502ca0",
+      "description": "上下灯罩外观在v10基础上缩小10%：上罩45×45×18mm，下罩39.24×39.24×24.57mm含颈段；内部适配原灯板与12mm灯杆螺纹，下罩螺纹改37.8×2.2mm。旋出与灯板取出路径无干涉，两块板继续沿用原发布。",
+      "snapshot": "product/references/versions/v11.zip"
+    }
+  ]
+}

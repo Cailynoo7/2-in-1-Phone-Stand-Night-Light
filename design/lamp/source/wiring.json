@@ -1,0 +1,123 @@
+{
+  "parts": [
+    {
+      "ref": "power",
+      "name": "v10 USB-C rechargeable power-path and regulated 5V board",
+      "quantity": 1
+    },
+    {
+      "ref": "led",
+      "name": "暖白LED灯板（项目自制）",
+      "quantity": 1
+    },
+    {
+      "ref": "battery",
+      "name": "FLY.553759.1500 protected pack",
+      "quantity": 1
+    },
+    {
+      "ref": "ntc",
+      "name": "MF52D 103F3435-100 battery temperature probe",
+      "quantity": 1
+    }
+  ],
+  "connections": [
+    {
+      "from": {
+        "part": "power",
+        "pin": "J2.1"
+      },
+      "to": {
+        "part": "led",
+        "pin": "J3.1"
+      },
+      "bus": "power",
+      "via": "jst-ph",
+      "evidence": [
+        "https://datasheet.lcsc.com/datasheet/pdf/6324c8615b21464c92f0a46fe6f6545c.pdf?productCode=C131337",
+        "https://datasheet.lcsc.com/datasheet/pdf/6c6fce4367275d84ec6a99bf09f1250f.pdf?productCode=C173752"
+      ]
+    },
+    {
+      "from": {
+        "part": "power",
+        "pin": "J2.2"
+      },
+      "to": {
+        "part": "led",
+        "pin": "J3.2"
+      },
+      "bus": "power",
+      "via": "jst-ph",
+      "evidence": [
+        "https://datasheet.lcsc.com/datasheet/pdf/6324c8615b21464c92f0a46fe6f6545c.pdf?productCode=C131337",
+        "https://datasheet.lcsc.com/datasheet/pdf/6c6fce4367275d84ec6a99bf09f1250f.pdf?productCode=C173752"
+      ]
+    },
+    {
+      "from": {
+        "part": "battery",
+        "pin": "P+"
+      },
+      "to": {
+        "part": "power",
+        "pin": "J4.1"
+      },
+      "bus": "power",
+      "via": "jst-ph",
+      "evidence": [
+        "https://atta.szlcsc.com/upload/public/pdf/source/20231019/4140540BC2641115AF342718D51CF060.pdf",
+        "https://datasheet.lcsc.com/datasheet/pdf/6c6fce4367275d84ec6a99bf09f1250f.pdf?productCode=C157929"
+      ]
+    },
+    {
+      "from": {
+        "part": "battery",
+        "pin": "P-"
+      },
+      "to": {
+        "part": "power",
+        "pin": "J4.2"
+      },
+      "bus": "power",
+      "via": "jst-ph",
+      "evidence": [
+        "https://atta.szlcsc.com/upload/public/pdf/source/20231019/4140540BC2641115AF342718D51CF060.pdf",
+        "https://datasheet.lcsc.com/datasheet/pdf/6c6fce4367275d84ec6a99bf09f1250f.pdf?productCode=C157929"
+      ]
+    },
+    {
+      "from": {
+        "part": "ntc",
+        "pin": "lead1"
+      },
+      "to": {
+        "part": "power",
+        "pin": "J4.3"
+      },
+      "bus": "analog",
+      "via": "jst-ph",
+      "evidence": [
+        "https://datasheet.lcsc.com/datasheet/pdf/82ea799f177b8342022ee6baa5ce253b.pdf?productCode=C394023",
+        "https://datasheet.lcsc.com/datasheet/pdf/6c6fce4367275d84ec6a99bf09f1250f.pdf?productCode=C157929"
+      ]
+    },
+    {
+      "from": {
+        "part": "ntc",
+        "pin": "lead2"
+      },
+      "to": {
+        "part": "power",
+        "pin": "J4.2"
+      },
+      "bus": "analog",
+      "via": "jst-ph",
+      "evidence": [
+        "https://datasheet.lcsc.com/datasheet/pdf/82ea799f177b8342022ee6baa5ce253b.pdf?productCode=C394023",
+        "https://datasheet.lcsc.com/datasheet/pdf/6c6fce4367275d84ec6a99bf09f1250f.pdf?productCode=C157929"
+      ]
+    }
+  ],
+  "schema_version": 1
+}

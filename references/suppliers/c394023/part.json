@@ -1,0 +1,86 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-01T07:33:15.689Z",
+  "lcsc_code": "C394023",
+  "manufacturer": "时恒",
+  "manufacturer_part_number": "MF52D 103F3435-100",
+  "description": "NTC Thermistor 10kΩ",
+  "category": "NTC热敏电阻",
+  "package": "-",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Resistance @ 25°C": "10kΩ",
+    "Power(Watts)": "50mW",
+    "Operating Temperature": "-40°C~+125°C",
+    "Thermal Time Constant": "7s",
+    "B Constant (25°C/85°C)": "3435K",
+    "B Constant (25°C/50°C)": "3380K",
+    "B Constant Tolerance": "±1%"
+  },
+  "lcsc_stock": 12555,
+  "price_breaks": [
+    {
+      "quantity": 5,
+      "unitPrice": 0.7366,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.6166,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.5566,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.3216,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.2856,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.2675,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 5,
+      "unitPrice": 0.0942,
+      "currency": "USD"
+    },
+    {
+      "quantity": 50,
+      "unitPrice": 0.0773,
+      "currency": "USD"
+    },
+    {
+      "quantity": 150,
+      "unitPrice": 0.0679,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0623,
+      "currency": "USD"
+    },
+    {
+      "quantity": 2000,
+      "unitPrice": 0.0574,
+      "currency": "USD"
+    },
+    {
+      "quantity": 5000,
+      "unitPrice": 0.0547,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/372742.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/82ea799f177b8342022ee6baa5ce253b.pdf?productCode=C394023",
+  "datasheet_file": "references/suppliers/c394023/c394023-datasheet.pdf"
+}

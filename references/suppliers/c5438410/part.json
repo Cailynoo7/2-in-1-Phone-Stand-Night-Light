@@ -1,0 +1,86 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-11-27T14:26:28.655Z",
+  "lcsc_code": "C5438410",
+  "manufacturer": "GCT",
+  "manufacturer_part_number": "USB4135-GF-A",
+  "description": "Type-C 母 卧贴",
+  "category": "USB连接器",
+  "package": "SMD",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Number of Ports": "1",
+    "Number of Contacts": "6P",
+    "Connector Type": "Type-C",
+    "Operating Temperature": "-30°C~+85°C",
+    "Voltage Rating": "48V",
+    "Gender": "Female",
+    "Mounting Type": "Surface Mount, Right Angle"
+  },
+  "lcsc_stock": 9026,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 5.58,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 4.46,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 3.9,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 3.35,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 3.02,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1200,
+      "unitPrice": 2.85,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 0.9218,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.7368,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 0.6443,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.5534,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.4989,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1200,
+      "unitPrice": 0.4708,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/6314253.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/b6333dca96c60259a67bd5613bc7bad7.pdf?productCode=C5438410",
+  "datasheet_file": "references/suppliers/c5438410/c5438410-datasheet.pdf"
+}

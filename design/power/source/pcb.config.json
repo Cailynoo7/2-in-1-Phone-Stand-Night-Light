@@ -1,0 +1,533 @@
+{
+  "schemaVersion": 1,
+  "title": "v9 rechargeable bus stop lamp power board",
+  "manufacturing": {
+    "name": "2-layer FR4 1oz prototype",
+    "layers": 2,
+    "copperThicknessOz": {
+      "outer": 1
+    },
+    "finishedThicknessMm": 1.6,
+    "defaultTraceWidthMm": 0.3,
+    "absoluteMinimumTraceWidthMm": 0.15,
+    "absoluteMinimumCopperClearanceMm": 0.15,
+    "preferredRoutingClearanceMm": 0.2,
+    "copperToBoardEdgeMm": 0.3,
+    "via": {
+      "diameterMm": 0.6,
+      "drillMm": 0.3
+    },
+    "waveSolderVia": {
+      "diameterMm": 0.9,
+      "drillMm": 0.5
+    }
+  },
+  "netClasses": {
+    "signal": {
+      "nominalWidthMm": 0.25,
+      "minimumWidthMm": 0.15,
+      "clearanceMm": 0.15
+    },
+    "cpu_io": {
+      "nominalWidthMm": 0.25,
+      "minimumWidthMm": 0.15,
+      "clearanceMm": 0.15
+    },
+    "power": {
+      "nominalWidthMm": 0.5,
+      "minimumWidthMm": 0.15,
+      "clearanceMm": 0.15
+    },
+    "high_current": {
+      "nominalWidthMm": 0.5,
+      "minimumWidthMm": 0.15,
+      "clearanceMm": 0.15
+    },
+    "ground": {
+      "nominalWidthMm": 0.5,
+      "minimumWidthMm": 0.15,
+      "clearanceMm": 0.15
+    },
+    "sensitive_analog": {
+      "nominalWidthMm": 0.25,
+      "minimumWidthMm": 0.15,
+      "clearanceMm": 0.15
+    },
+    "clock_high_speed": {
+      "nominalWidthMm": 0.25,
+      "minimumWidthMm": 0.15,
+      "clearanceMm": 0.15
+    },
+    "differential_pair": {
+      "nominalWidthMm": 0.25,
+      "minimumWidthMm": 0.15,
+      "clearanceMm": 0.15
+    }
+  },
+  "nets": {
+    "VBUS": {
+      "class": "power",
+      "escape": {
+        "widthMm": 0.25,
+        "clearanceMm": 0.15,
+        "maxLengthMm": 2,
+        "componentRefs": [
+          "U1"
+        ],
+        "rationale": "BQ24074 0.28mm pad height, 0.5mm pitch. 0.25mm 1oz copper supports <=500mA input and <=396mA battery charge; widen locally at IC and capacitors."
+      }
+    },
+    "SYS": {
+      "class": "power",
+      "escape": {
+        "widthMm": 0.25,
+        "clearanceMm": 0.15,
+        "maxLengthMm": 2,
+        "componentRefs": [
+          "U1",
+          "U2"
+        ],
+        "rationale": "Fine pitch 0.28 to 0.30mm pads; system <=0.35A continuous, regulated output <=0.15A. Short local escape then same-net pads/copper distribute current."
+      }
+    },
+    "BAT": {
+      "class": "power",
+      "escape": {
+        "widthMm": 0.25,
+        "clearanceMm": 0.15,
+        "maxLengthMm": 2,
+        "componentRefs": [
+          "U1"
+        ],
+        "rationale": "BQ24074 0.28mm pad height, 0.5mm pitch. 0.25mm 1oz copper supports <=500mA input and <=396mA battery charge; widen locally at IC and capacitors."
+      }
+    },
+    "P5V": {
+      "class": "power",
+      "escape": {
+        "widthMm": 0.25,
+        "clearanceMm": 0.15,
+        "maxLengthMm": 2,
+        "componentRefs": [
+          "U1",
+          "U2"
+        ],
+        "rationale": "Fine pitch 0.28 to 0.30mm pads; system <=0.35A continuous, regulated output <=0.15A. Short local escape then same-net pads/copper distribute current."
+      }
+    },
+    "GND": {
+      "class": "ground",
+      "escape": {
+        "widthMm": 0.25,
+        "clearanceMm": 0.15,
+        "maxLengthMm": 2,
+        "componentRefs": [
+          "U2"
+        ],
+        "rationale": "TPS61023 0.3mm ground pad to adjacent ground stitching via; ground planes provide the return path."
+      }
+    },
+    "SW": {
+      "class": "power",
+      "rationale": "Local boost switch node, 150mA 5V load; keep short and join narrow IC pad with solid copper area after pad inspection.",
+      "nominalWidthMm": 0.3,
+      "minimumWidthMm": 0.25,
+      "layers": [
+        "top"
+      ],
+      "maxVias": 0
+    },
+    "CC1": {
+      "class": "signal"
+    },
+    "CC2": {
+      "class": "signal"
+    },
+    "TS_BIAS": {
+      "class": "signal"
+    },
+    "CE": {
+      "class": "signal"
+    },
+    "EN": {
+      "class": "signal"
+    },
+    "ILIM": {
+      "class": "signal"
+    },
+    "TMR": {
+      "class": "signal"
+    },
+    "ITERM": {
+      "class": "signal"
+    },
+    "ISET": {
+      "class": "signal"
+    },
+    "FB": {
+      "class": "signal"
+    },
+    "TEMP_OK": {
+      "class": "signal"
+    },
+    "NTC": {
+      "class": "signal"
+    },
+    "HOT": {
+      "class": "signal"
+    },
+    "COLD": {
+      "class": "signal"
+    }
+  },
+  "footprintExceptions": [],
+  "copperPours": {
+    "enabled": true,
+    "groundLayers": [
+      "top",
+      "bottom"
+    ],
+    "planeLayers": [],
+    "clearanceMm": 0.2,
+    "padMarginMm": 0.2,
+    "traceMarginMm": 0.2,
+    "boardEdgeMarginMm": 0.4,
+    "cutoutMarginMm": 0,
+    "removeIslands": true
+  },
+  "stitchingVias": [
+    {
+      "name": "U1_THERMAL_0",
+      "net": "GND",
+      "xMm": -10.45,
+      "yMm": 3.55,
+      "rationale": "TI BQ24074 exposed thermal pad ground vias; reflow assembly, EP must be grounded.",
+      "diameterMm": 0.6,
+      "drillMm": 0.3
+    },
+    {
+      "name": "U1_THERMAL_1",
+      "net": "GND",
+      "xMm": -9.55,
+      "yMm": 3.55,
+      "rationale": "TI BQ24074 exposed thermal pad ground vias; reflow assembly, EP must be grounded.",
+      "diameterMm": 0.6,
+      "drillMm": 0.3
+    },
+    {
+      "name": "U1_THERMAL_2",
+      "net": "GND",
+      "xMm": -10.45,
+      "yMm": 4.45,
+      "rationale": "TI BQ24074 exposed thermal pad ground vias; reflow assembly, EP must be grounded.",
+      "diameterMm": 0.6,
+      "drillMm": 0.3
+    },
+    {
+      "name": "U1_THERMAL_3",
+      "net": "GND",
+      "xMm": -9.55,
+      "yMm": 4.45,
+      "rationale": "TI BQ24074 exposed thermal pad ground vias; reflow assembly, EP must be grounded.",
+      "diameterMm": 0.6,
+      "drillMm": 0.3
+    },
+    {
+      "name": "GND_U2_STITCH",
+      "net": "GND",
+      "xMm": 10.4,
+      "yMm": -3.4,
+      "rationale": "Local boost power-ground return adjacent to pin4; 0.6/0.3 via connects both ground planes."
+    }
+  ],
+  "copperAreas": [
+    {
+      "name": "SYS_OUT_PAIR",
+      "net": "SYS",
+      "layer": "top",
+      "polygonMm": [
+        [
+          -8.9,
+          3.61
+        ],
+        [
+          -7.95,
+          3.61
+        ],
+        [
+          -7.95,
+          4.39
+        ],
+        [
+          -8.9,
+          4.39
+        ]
+      ],
+      "rationale": "Join adjacent OUT pins10 and11 locally without entering CHG or ILIM pad clearances."
+    }
+  ],
+  "traces": [
+    {
+      "name": "CHARGER_SYS_CAP",
+      "net": "SYS",
+      "layer": "top",
+      "widthMm": 0.25,
+      "points": [
+        [
+          -8,
+          4
+        ],
+        [
+          -7.5,
+          4
+        ],
+        "C4-1"
+      ],
+      "rationale": "Short feed from paired OUT copper to local system bypass capacitor; avoids adjacent CHG and ILIM pads."
+    },
+    {
+      "name": "BOOST_GROUND_RETURN",
+      "net": "GND",
+      "layer": "top",
+      "widthMm": 0.25,
+      "points": [
+        "U2-4",
+        [
+          9.75,
+          -2.75
+        ],
+        "GND_U2_STITCH"
+      ],
+      "rationale": "Short power-ground escape to the adjacent return via, clear of the switch node."
+    }
+  ],
+  "lengthMatchGroups": [],
+  "keepouts": [
+    {
+      "name": "H1_CLEAR",
+      "purpose": "mounting_hole",
+      "shape": "circle",
+      "xMm": -25,
+      "yMm": 0,
+      "radiusMm": 3,
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "rationale": "M2\u88c5\u914d\u5934\u90e8\u4e0e\u5b54\u5468\u56f4\u94dc\u7b94\u95f4\u9694"
+    },
+    {
+      "name": "H2_CLEAR",
+      "purpose": "mounting_hole",
+      "shape": "circle",
+      "xMm": 25,
+      "yMm": 0,
+      "radiusMm": 3,
+      "layers": [
+        "top",
+        "bottom"
+      ],
+      "rationale": "M2\u88c5\u914d\u5934\u90e8\u4e0e\u5b54\u5468\u56f4\u94dc\u7b94\u95f4\u9694"
+    }
+  ],
+  "allowedOverlaps": [],
+  "allowedViaInPadComponents": [
+    "U1"
+  ],
+  "pcbRuleExceptions": [],
+  "componentOrientations": [
+    {
+      "componentRef": "J1",
+      "nativeOpening": "down",
+      "targetOpening": "up",
+      "expectedLayer": "top",
+      "rationale": "USB\u4f4d\u4e8e\u5e95\u5ea7\u540e\u4fa7\uff0c\u4f9b\u5e94\u5546\u5c01\u88c5\u65b9\u5411\u7531\u9884\u89c8\u6838\u5b9e"
+    },
+    {
+      "componentRef": "J2",
+      "rationale": "Horizontal PH2 faces the lamp-pole side; keeps the 400mm harness short enough and below the reduced deck.",
+      "nativeOpening": "up",
+      "targetOpening": "left",
+      "expectedLayer": "top"
+    },
+    {
+      "componentRef": "J4",
+      "rationale": "Horizontal PH mating to keep the plug and wires below the reduced deck.",
+      "nativeOpening": "down",
+      "targetOpening": "left",
+      "expectedLayer": "top"
+    },
+    {
+      "componentRef": "SW1",
+      "vertical": true,
+      "rationale": "Top-actuated SPDT slide switch, deck extension cap."
+    }
+  ],
+  "bomBindings": [
+    {
+      "bomItemId": "usb_c",
+      "designators": [
+        "J1"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "power_led_connector",
+      "designators": [
+        "J2"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "cc_resistor",
+      "designators": [
+        "R1",
+        "R2"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "decoupling",
+      "designators": [
+        "C1",
+        "C8"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "charger_power_path",
+      "designators": [
+        "U1"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "boost_5v",
+      "designators": [
+        "U2"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "lamp_switch",
+      "designators": [
+        "SW1"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "battery_temp_connector",
+      "designators": [
+        "J4"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "temp_comparator",
+      "designators": [
+        "U3"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "charge_enable_fet",
+      "designators": [
+        "Q1"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "boost_inductor",
+      "designators": [
+        "L1"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "bulk_10uf",
+      "designators": [
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "boost_output_cap",
+      "designators": [
+        "C6",
+        "C7"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "res_10k",
+      "designators": [
+        "R3",
+        "R7",
+        "R8"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "res_100k",
+      "designators": [
+        "R9",
+        "R10",
+        "R12",
+        "R14"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "res_120k",
+      "designators": [
+        "R11"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "res_59k",
+      "designators": [
+        "R13"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "charge_iset",
+      "designators": [
+        "R4"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "charge_iterm",
+      "designators": [
+        "R5"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "charge_timer",
+      "designators": [
+        "R6"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "charge_ilim",
+      "designators": [
+        "R15"
+      ],
+      "populate": true
+    },
+    {
+      "bomItemId": "boost_feedback_top",
+      "designators": [
+        "R16"
+      ],
+      "populate": true
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+l=param('battery_paper_length',62)
+w=param('battery_paper_width',37)
+t=param('battery_paper_thickness',0.3)
+s=extrude(RectangleRounded(l,w,1),t)
+s.color=srgb('#DABF89')
+publish('battery_insulation',s,'电池绝缘纸垫',role='reference')

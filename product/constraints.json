@@ -1,0 +1,240 @@
+{
+  "units": "mm",
+  "draft": false,
+  "base_envelope": [
+    198,
+    90,
+    16.2
+  ],
+  "lamp_height": 252,
+  "bench_length": 121.5,
+  "power_board_envelope": [
+    58,
+    32.85,
+    10.4
+  ],
+  "led_board_envelope": [
+    28,
+    22,
+    9
+  ],
+  "wire_bore_diameter": 5,
+  "led_optical_clearance": 8,
+  "default_wall": 2.16,
+  "pcb_mounting_holes": {
+    "centers": [
+      [
+        -25,
+        0
+      ],
+      [
+        25,
+        0
+      ]
+    ],
+    "diameter": 2.4
+  },
+  "usb_connector": {
+    "part_number": "USB4135-GF-A",
+    "source": "GCT USB4135 page1 + exact KiCad USB4135-GF-A footprint/STEP",
+    "body_size": [
+      11.14,
+      6.9,
+      3.25
+    ],
+    "receptacle_center_above_pcb": 1.68,
+    "model_missing": false
+  },
+  "prototype_limitations": [
+    "续航≥4小时、实际亮度与透光、供电切换、充满终止、组合工况温升和打印松紧须首样实测；几何与电路制造检查不替代上述实测。"
+  ],
+  "assembly": {
+    "power_pcb_position": [
+      0,
+      26.85,
+      5.8
+    ],
+    "power_pcb_top_z": 7.395,
+    "usb_opening_center": [
+      0,
+      45,
+      9.08
+    ],
+    "led_board_position": [
+      -5.4,
+      6.3,
+      206.8
+    ],
+    "bed_mm": [
+      256,
+      256
+    ],
+    "adhesive_joints": [
+      "bench locating pins to deck",
+      "hollow pole locating spigot to deck",
+      "sign insert and graphic",
+      "battery cradle flat underside to base"
+    ],
+    "power_pcb_native_step_transform": {
+      "position_mm": [
+        -100,
+        126.85,
+        5.8
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    "switch_slot_center": [
+      20,
+      32.85,
+      17.325
+    ],
+    "switch_cap_position": [
+      19,
+      32.85,
+      12.6
+    ],
+    "mechanical_joints": [
+      "printed upper shade to pole thread",
+      "printed diffuser to upper shade thread",
+      "PETG sign C clips to pole",
+      "removable PETG switch cap light press fit"
+    ],
+    "usb_opening_size_mm": [
+      9.4,
+      3.7
+    ],
+    "usb_recess_mm": 0.3,
+    "usb_receptacle_front_center_mm": [
+      0,
+      44.7,
+      9.075
+    ],
+    "power_pcb_removal": "先断电、拆上盖、拔插头并拆M2螺丝；向前-Y移2.5mm，绕世界X轴(0,38.5,7.4)将前端上抬25°，整体抬1mm，向前移6mm，上提25mm；安装反向。",
+    "power_board_release_id": "7f11cb07ce1e3e4be4652663eb43f49d0f74ef2627c659be6e70ee49dd6fb70f",
+    "led_board_release_id": "a042f20452df00fa560c8f818a57d8a40cb9433a1ab42d697a227b9840502ca0"
+  },
+  "battery": {
+    "bom_item": "rechargeable_battery",
+    "part_number": "FLY.553759.1500",
+    "source": "references/suppliers/c18723472/c18723472-datasheet.pdf pages 4-5",
+    "nominal_size_mm": [
+      61.5,
+      37,
+      5.5
+    ],
+    "max_size_mm": [
+      62.5,
+      38,
+      5.8
+    ],
+    "lead_length_mm": [
+      55,
+      65
+    ],
+    "termination": "26AWG red P+, black P-, 2mm tinned wire ends; no plug",
+    "nominal_capacity_mAh": 1500,
+    "minimum_capacity_mAh": 1490,
+    "nominal_voltage_V": 3.7,
+    "charge_voltage_V": 4.2,
+    "standard_charge_current_mA": 300,
+    "max_continuous_discharge_mA": 750,
+    "charge_temperature_C": [
+      0,
+      45
+    ],
+    "protected": true,
+    "position_mm": [
+      18,
+      -13,
+      6.16
+    ],
+    "cradle_position_mm": [
+      18,
+      -13,
+      2.16
+    ],
+    "cradle_pocket_mm": [
+      64,
+      40
+    ],
+    "cradle_outer_mm": [
+      68,
+      44,
+      9.7
+    ],
+    "strap_underpass_mm": [
+      12,
+      1.7
+    ],
+    "pad_thickness_mm": 0.8,
+    "insulation_thickness_mm": 0.3,
+    "ntc_max_size_mm": [
+      7.5,
+      3,
+      3
+    ],
+    "ntc_center_mm": [
+      36,
+      -13,
+      13.16
+    ],
+    "charging_window_nominal_C": [
+      20,
+      40
+    ],
+    "strap_closure": "薄型10mm绑带，单层越过电池顶部；搭接头放托架前侧竖面，不得堆在电池上方。"
+  },
+  "power_board_outline_mm": [
+    58,
+    30,
+    1.6
+  ],
+  "fit_validation": {
+    "revision": "17a033897b6763b90fe67b1f18b43a3ddc569e06937deafbbcd0f5686108e0b8",
+    "mesh_tolerance_mm": 0.02,
+    "max_motion_step_mm": 0.2,
+    "PH2_plug_envelope_to_base_mm": 0.5,
+    "max_cell_to_cradle_mm": 0.7481,
+    "max_ntc_to_deck_mm": 1.24,
+    "strap_top_to_deck_mm": 1.74,
+    "board_mount_seating_clearance_mm": 0.065,
+    "unintended_overlap": false
+  },
+  "lamp_head": {
+    "exterior_scale_vs_v10": 0.9,
+    "shade_size_mm": [
+      45,
+      45,
+      18
+    ],
+    "diffuser_size_mm": [
+      39.24,
+      39.24,
+      24.57
+    ],
+    "diffuser_wall_mm": 1.2,
+    "shade_position_mm": [
+      -5.4,
+      6.3,
+      199.8
+    ],
+    "diffuser_position_mm": [
+      -5.4,
+      6.3,
+      199.62
+    ],
+    "pole_coupling_diameter_mm": 12,
+    "lower_coupling_diameter_mm": 37.8,
+    "lower_thread_pitch_mm": 2.2,
+    "lower_thread_length_mm": 4.05,
+    "led_board_clearance_to_diffuser_mm": 0.685,
+    "board_seating_contact_mm": 0.015,
+    "mesh_tolerance_mm": 0.02,
+    "thread_path_step_mm": 1,
+    "led_board_unchanged": true
+  }
+}
